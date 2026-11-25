@@ -1,81 +1,88 @@
 {
-"COMMON": {
-  "AreYouSure": "本当によろしいですか？",
-  "Cancel": "キャンセル",
-  "Confirm": "確定",
-  "Default": "デフォルト",
-  "Delete": "削除",
-  "No": "いいえ",
-  "None": "なし",
-  "Unknown": "不明",
-  "Yes": "はい"
-},
-
+"DOCUMENT.Activity": "用途",
+"DOCUMENT.Advancement": "成長",
 "DOCUMENT.DND5E": {
-  "Activity": "用途",
-  "Advancement": "成長",
   "Warning": {
     "SelectType": "作成を完了するには{name}種別を選択する必要があります。"
-  }
+  },
+  "Activity": "用途",
+  "Advancement": "成長"
 },
 
-"TYPES.Actor.character": "PC",
-"TYPES.Actor.characterPl": "PC",
-"TYPES.Actor.encounter": "遭遇",
-"TYPES.Actor.encounterPl": "遭遇",
-"TYPES.Actor.group": "グループ",
-"TYPES.Actor.groupPl": "グループ",
-"TYPES.Actor.npc": "NPC",
-"TYPES.Actor.npcPl": "NPC",
-"TYPES.Actor.vehicle": "乗り物",
-"TYPES.Actor.vehiclePl": "乗り物",
+"TYPES.Actor": {
+  "character": "PC",
+  "characterPl": "PC",
+  "encounter": "遭遇",
+  "encounterPl": "遭遇",
+  "faction": "勢力",
+  "factionPl": "勢力",
+  "group": "グループ",
+  "groupPl": "グループ",
+  "npc": "NPC",
+  "npcPl": "NPC",
+  "vehicle": "乗り物",
+  "vehiclePl": "乗り物"
+},
 
-"TYPES.ActiveEffect.enchantment": "付与効果",
-"TYPES.ActiveEffect.enchantmentPl": "付与効果",
+"TYPES.ActiveEffect": {
+  "enchantment": "付与効果",
+  "enchantmentPl": "付与効果"
+},
 
 "TYPES.ChatMessage": {
+  "item": "アイテムメッセージ",
+  "prompt": "確認メッセージ",
   "request": "要求メッセージ",
   "rest": "休憩メッセージ",
+  "timePassed": "時間経過メッセージ",
   "turn": "戦闘ターンメッセージ",
   "usage": "使用法メッセージ"
 },
 
-"TYPES.Item.background": "背景",
-"TYPES.Item.backgroundPl": "背景",
-"TYPES.Item.container": "容器",
-"TYPES.Item.containerPl": "容器",
-"TYPES.Item.class": "クラス",
-"TYPES.Item.classPl": "クラス",
-"TYPES.Item.consumable": "消耗品",
-"TYPES.Item.consumablePl": "消耗品",
-"TYPES.Item.equipment": "装備品",
-"TYPES.Item.equipmentPl": "装備品",
-"TYPES.Item.facility": "施設",
-"TYPES.Item.facilityPl": "施設",
-"TYPES.Item.feat": "特徴",
-"TYPES.Item.featurePl": "特徴",
-"TYPES.Item.loot": "荷物",
-"TYPES.Item.lootPl": "荷物",
-"TYPES.Item.race": "種族",
-"TYPES.Item.racePl": "種族",
-"TYPES.Item.raceLegacy": "種族",
-"TYPES.Item.raceLegacyPl": "種族",
-"TYPES.Item.spell": "呪文",
-"TYPES.Item.spellPl": "呪文",
-"TYPES.Item.subclass": "サブクラス",
-"TYPES.Item.subclassPl": "サブクラス",
-"TYPES.Item.tool": "道具",
-"TYPES.Item.toolPl": "道具",
-"TYPES.Item.weapon": "武器",
-"TYPES.Item.weaponPl": "武器",
+"TYPES.Item": {
+  "background": "背景",
+  "backgroundPl": "背景",
+  "container": "容器",
+  "containerPl": "容器",
+  "class": "クラス",
+  "classPl": "クラス",
+  "consumable": "消耗品",
+  "consumablePl": "消耗品",
+  "equipment": "装備品",
+  "equipmentPl": "装備品",
+  "facility": "施設",
+  "facilityPl": "施設",
+  "feat": "特徴",
+  "featurePl": "特徴",
+  "loot": "荷物",
+  "lootPl": "荷物",
+  "race": "種族",
+  "racePl": "種族",
+  "raceLegacy": "種族",
+  "raceLegacyPl": "種族",
+  "renown": "名声",
+  "renownPl": "名声",
+  "spell": "呪文",
+  "spellPl": "呪文",
+  "subclass": "サブクラス",
+  "subclassPl": "サブクラス",
+  "tool": "道具",
+  "toolPl": "道具",
+  "weapon": "武器",
+  "weaponPl": "武器"
+},
 
 "TYPES.RegionBehavior": {
+  "dnd5e.antimagic": "魔法無効",
+  "dnd5e.applyActiveEffect": "アクティブ効果を適用 (5e)",
   "dnd5e.difficultTerrain": "移動困難な地形",
   "dnd5e.rotateArea": "範囲の回転"
 },
 
 "TYPES.HINTS": {
   "RegionBehavior": {
+    "dnd5e.antimagic": "リージョン内で魔法の能力やアイテムを使用できなくします。",
+    "dnd5e.applyActiveEffect": "リージョン内にいて条件を満たすコマにアクティブ効果を適用します。",
     "dnd5e.difficultTerrain": "リージョンを移動困難な地形として設定し、その種別と影響を受ける対象を設定します。",
     "dnd5e.rotateArea": "中心点を軸に、コマ、タイル、ウォール、その他のオブジェクトを回転させます。"
   }
@@ -93,14 +100,68 @@
 
 "DND5E.ABILITY": {
   "Configure": {
+    "AttackLabel": "{ability}攻撃",
     "CheckLabel": "{ability}判定",
     "SaveLabel": "{ability}セーヴ",
     "Title": "{ability}設定"
   },
+  "FIELDS": {
+    "abilities": {
+      "element": {
+        "attack": {
+          "roll": {
+            "bonus": { "label": "攻撃ボーナス" },
+            "max": { "label": "攻撃ロールの最大値" },
+            "min": { "label": "攻撃ロールの最小値" },
+            "mode": { "label": "攻撃の有利・不利" }
+          }
+        },
+        "check": {
+          "roll": {
+            "bonus": { "label": "判定ボーナス" },
+            "max": { "label": "判定ロールの最大値" },
+            "min": { "label": "判定ロールの最小値" },
+            "mode": { "label": "判定の有利・不利" }
+          }
+        },
+        "save": {
+          "roll": {
+            "bonus": { "label": "セーヴボーナス" },
+            "max": { "label": "セーヴロールの最大値" },
+            "min": { "label": "セーヴロールの最小値" },
+            "mode": { "label": "セーヴの有利・不利" }
+          }
+        }
+      }
+    }
+  },
+  "Formatter": {
+    "Attack": {
+      "AdvantageMode": "{name}攻撃の有利・不利",
+      "Bonus": "{name}攻撃ボーナス",
+      "Maximum": "{name}攻撃ロールの最大値",
+      "Minimum": "{name}攻撃ロールの最小値"
+    },
+    "Check": {
+      "AdvantageMode": "{name}判定の有利モード",
+      "Bonus": "{name}判定ボーナス",
+      "Maximum": "{name}判定ロールの最大値",
+      "Minimum": "{name}判定ロールの最小値"
+    },
+    "Maximum": "{name}の最大値",
+    "Save": {
+      "AdvantageMode": "{name}セーヴの有利モード",
+      "Bonus": "{name}セーヴ・ボーナス",
+      "Maximum": "{name}セーヴ・ロールの最大値",
+      "Minimum": "{name}セーヴ・ロールの最小値",
+      "Proficiency": "{name}セーヴ習熟"
+    },
+    "Score": "{name}値"
+  },
   "SECTIONS": {
     "Bonuses": {
       "Label": "{ability}ボーナス",
-      "Hint": "このボーナスは{ability}で行った判定とセーヴに適用されます。"
+      "Hint": "このボーナスは{ability}で行う攻撃、判定、セーヴに適用されます。"
     },
     "Global": {
       "Label": "全体ボーナス",
@@ -144,13 +205,12 @@
 "DND5E.AbilityUseUse": "能力使用",
 "DND5E.AbilityUseConfig": "使用設定",
 "DND5E.AbilityBonuses": "能力値ボーナス",
-"DND5E.AbilityConfigure": "能力値判定とセーヴ設定",
+"DND5E.AbilityConfigure": "{ability}設定",
 "DND5E.AbilityConfigureTitle": "{ability}セーヴ設定",
 "DND5E.AbilitySaveConfigure": "{ability}セーヴィング・スロー",
 "DND5E.AbilityCheckConfigure": "{ability}能力値判定",
 "DND5E.AbilityCheckConfigurationHint": "判定ボーナス設定",
 "DND5E.AbilityConfigurationHint": "能力値のセーヴ習熟、セーヴボーナス、判定ボーナスを設定します。",
-"DND5E.AbilityCheckBonus": "判定ボーナス",
 "DND5E.AbilityCheckGlobalBonusHint": "このキャラクターが行うすべての判定に加算されます。",
 "DND5E.Action": "アクション",
 "DND5E.ActionAbbr": "ア",
@@ -274,16 +334,6 @@
   }
 },
 
-"DND5E.ACTIVEEFFECT": {
-  "AttributeKeyTooltip": "一般的なキーの一覧については、<a href=\"{url}\">wiki</a>を参照してください。",
-  "FIELDS": {
-    "statuses": {
-      "label": "状態",
-      "hint": "このアクティブ効果の影響下にある間、目標は次の追加の効果も適用される。"
-    }
-  }
-},
-
 "DND5E.ACTIVITY": {
   "Action": {
     "Create": "用途を作成",
@@ -295,6 +345,24 @@
     "other": "用途"
   },
   "FIELDS": {
+    "behaviors": {
+      "element": {
+        "level": {
+          "label": "レベル制限",
+          "hint": "この行動を適用するために必要なレベルの範囲。",
+          "max": {
+            "label": "最大レベル"
+          },
+          "min": {
+            "label": "最小レベル"
+          }
+        },
+        "name": {
+          "label": "名称"
+        }
+      },
+      "label": "効果範囲の行動"
+    },
     "description": {
       "label": "説明",
       "chatFlavor": {
@@ -374,11 +442,9 @@
   }
 },
 
-"DND5E.ActiveEffectOverrideWarning": "この値はアクティブ効果によって変更されていますので編集不可能です。効果を無効にしてから編集してください。",
 "DND5E.Add": "追加",
 "DND5E.AdditionalControls": "追加操作",
 "DND5E.AdditionalSettings": "追加設定",
-"DND5E.AddEmbeddedItemPromptHint": "これらのアイテムを君のキャラクターシートに追加しますか？",
 "DND5E.Advanced": "高度",
 
 "DND5E.ADVANCEMENT": {
@@ -450,11 +516,17 @@
     "Delete": "削除",
     "Duplicate": "複製",
     "Edit": "編集",
+    "ModifyChoices": "選択肢編集",
     "View": "閲覧"
   },
   "Config": {
     "AnyLevel": "任意",
-    "Details": "成長詳細"
+    "Details": "成長詳細",
+    "Status": {
+      "Complete": "設定済み",
+      "Incomplete": "未設定"
+    },
+    "Title": "{item}の成長設定"
   },
   "Defaults": {
     "BackgroundFeat": "背景特技",
@@ -473,6 +545,26 @@
     },
     "Label": "成長の変化を初期化",
     "Options": "オプション"
+  },
+  "FIELDS": {
+    "classRestriction": {
+      "label": "利用できるクラス",
+      "none": "すべてのクラス",
+      "primary": "元のクラスのみ",
+      "secondary": "マルチクラスのみ"
+    },
+    "hint": {
+      "label": "ヒント"
+    },
+    "img": {
+      "label": "カスタムアイコン"
+    },
+    "level": {
+      "label": "レベル"
+    },
+    "name": {
+      "label": "カスタム名"
+    }
   },
   "HitPoints": {
     "Action": {
@@ -530,7 +622,8 @@
       },
       "restriction": {
         "level": {
-          "Available": "獲得可能なレベル",
+          "Available": "獲得可能な任意のレベル（初級呪文を含む）",
+          "AvailableNoCantrips": "利用可能な任意のレベル（初級呪文を除く）",
           "hint": "獲得できる呪文のレベルを指定します。",
           "label": "呪文レベル"
         },
@@ -538,12 +631,19 @@
           "hint": "これらのリストに載っている呪文のみ使用可能です。",
           "label": "呪文リスト"
         },
+        "school": {
+          "hint": "これらの系統の呪文のみを許可します。",
+          "label": "呪文の系統"
+        },
         "subtype": {
           "label": "サブ種別"
         },
         "type": {
           "label": "種別"
         }
+      },
+      "sorting": {
+        "label": "並び替えモード"
       },
       "type": {
         "Any": "すべて",
@@ -564,10 +664,15 @@
       "NoOriginal": "前回選択した特徴が存在しないため、入れ替え不可能です。",
       "SpellLevelAvailable": "{level}以下のレベルの呪文のみを選べます。",
       "SpellLevelSpecific": "{level}レベルの呪文のみを獲得できます。",
-      "SpellList": "この成長で選択可能な呪文は、呪文リスト {lists} に記載されているもののみです。"
+      "SpellList": "この成長で選択可能な呪文は、呪文リスト {lists} に記載されているもののみです。",
+      "SpellSchool": "この成長では{schools}系統の呪文のみを選択できます。"
     }
   },
   "ItemGrant": {
+    "DefaultTitle": {
+      "ClassFeatures": "クラス特徴",
+      "SubclassFeatures": "サブクラス特徴"
+    },
     "Details": "獲得詳細",
     "DropHint": "アイテムをここにドラッグ＆ドロップし、この成長で獲得されるリストに追加してください。",
     "FIELDS": {
@@ -577,6 +682,9 @@
       "optional": {
         "label": "任意",
         "hint": "成長時、PLは任意として指定されたアイテムを獲得しなくても良くなります。これ以外の場合は必ず獲得しないといけません。"
+      },
+      "sorting": {
+        "label": "並び替えモード"
       }
     },
     "Hint": "キャラクターが特定のレベルに達したとき、アイテム（装備、特徴、呪文等）を獲得します。",
@@ -584,8 +692,15 @@
     "Warning": {
       "Container": "容器の内容物は容器とともに追加されません。",
       "Duplicate": "そのアイテムはすでに成長に含まれています。",
-      "Recursive": "アイテム自身を成長のリストに含めることはできません。"
+      "Recursive": "アイテム自身を成長のリストに含めることはできません。",
+      "Type": "{type}のアイテムはこの成長種別に追加できません。"
     }
+  },
+  "Label": "成長",
+  "Level": {
+    "Any": "任意のレベル",
+    "None": "レベルなし",
+    "Specific": "レベル{level}"
   },
   "Manager": {
     "Action": {
@@ -621,6 +736,33 @@
     "Hint": "{name} に追加される成長を選択してください。",
     "Selection": "成長選択",
     "Title": "成長をマイグレートする"
+  },
+  "ModifyItem": {
+    "Action": {
+      "AddChange": "変更を追加",
+      "DeleteChange": "変更を削除"
+    },
+    "DropHint": "ここに付与効果をドロップ",
+    "Empty": {
+      "WithDropdown": "変更がありません。上の<i class=\"fa-solid fa-plus\"></i>ボタンで作成するか、ドロップダウンから既存の効果を選択してください。",
+      "WithoutDropdown": "変更がありません。上の<i class=\"fa-solid fa-plus\"></i>ボタンを使用して作成してください。"
+    },
+    "FIELDS": {
+      "changes": {
+        "element": {
+          "enchantment": {
+            "label": "適用する付与効果"
+          },
+          "identifiers": {
+            "hint": "この付与効果で変更されるアイテムの識別子。アイテム種別を接頭辞にできます（例: \"spell:mage-hand\"）。",
+            "label": "変更対象のアイテム"
+          }
+        },
+        "label": "アイテムの変更"
+      }
+    },
+    "Hint": "付与効果を使って既存のアイテムを変更します。",
+    "Title": "アイテムの変更"
   },
   "ScaleValue": {
     "Action": {
@@ -658,10 +800,10 @@
       "Dice": {
         "FIELDS": {
           "faces": {
-            "label": "Faces"
+            "label": "面数"
           },
           "number": {
-            "label": "Number"
+            "label": "個数"
           }
         },
         "Hint": "バードの声援のダイスや戦技ダイスなど、ダイスの式そのものが変化する特徴のためのスケール変数です。",
@@ -685,7 +827,22 @@
         "Hint": "スケール変数の種別が何でも良いときや、何にすれば良いのかわからないときに使ってください。",
         "Identifier": "現在のレベルのスケール変数は以下の式で使用できます:<br><copyable-text>@scale.{class}.{identifier}</copyable-text>",
         "Label": "任意"
+      },
+      "Usage": {
+        "FIELDS": {
+          "period": {
+            "label": "期間"
+          },
+          "value": {
+            "label": "使用回数"
+          }
+        },
+        "Hint": "一定期間におけるアイテムの使用回数を表すために使用します。",
+        "Label": "用法"
       }
+    },
+    "Warning": {
+      "DuplicateIdentifier": "複数の尺度値で識別子{identifier}が重複しています。"
     }
   },
   "Size": {
@@ -717,7 +874,7 @@
         "prepared": {
           "label": "準備"
         },
-      "uses": {
+        "uses": {
           "max": {
             "label": "回数"
           },
@@ -760,14 +917,16 @@
       "choices": {
         "hint": "以下の特性はPLが選択できるものとして表示されます。",
         "label": "選択",
-        "FIELDS": {
+        "element": {
           "count": {
-            "label": "個数"
+            "label": "数"
           },
           "pool": {
             "label": "特性"
           }
-        }
+        },
+        "FIELDS.count.label": "個数",
+        "FIELDS.pool.label": "特性"
       },
       "grants": {
         "hint": "この特性はすでに同名のものを持っていない限り、必ず付与されるものです。",
@@ -805,38 +964,26 @@
   }
 },
 
-"DND5E.AdvancementChoices": "選択",
-"DND5E.AdvancementClassRestriction": "利用できるクラス",
-"DND5E.AdvancementClassRestrictionNone": "すべてのクラス",
-"DND5E.AdvancementClassRestrictionPrimary": "元のクラスのみ",
-"DND5E.AdvancementClassRestrictionSecondary": "マルチクラスのみ",
-"DND5E.AdvancementConfigurationActionDisable": "編集を無効化",
-"DND5E.AdvancementConfigurationActionEnable": "編集を有効化",
-"DND5E.AdvancementConfigurationModeDisabled": "編集が無効化されています",
-"DND5E.AdvancementConfigurationModeEnabled": "編集が有効化されています",
-"DND5E.AdvancementConfigureTitle": "{item}の成長設定",
-"DND5E.AdvancementConfigureAllowDrops": "PL追加を許可",
-"DND5E.AdvancementConfigureAllowDropsHint": "PLがこの成長メニューに独自のアイテム追加するのを許可しますか？",
-"DND5E.AdvancementConfigureDropAreaHint": "PLが選ぶ選択肢をここにドラッグ＆ドロップして追加できます。",
-"DND5E.AdvancementConfiguredComplete": "設定済み",
-"DND5E.AdvancementConfiguredIncomplete": "未設定",
-"DND5E.AdvancementCustomIcon": "カスタムアイコン",
-"DND5E.AdvancementCustomTitle": "カスタム名",
-"DND5E.AdvancementFlowDropAreaHint": "アイテムをここにドロップすると、獲得できるようになります。",
-"DND5E.AdvancementHint": "ヒント",
-"DND5E.AdvancementItemTypeInvalidWarning": "{type}のアイテムはこの成長種別に追加できません。",
-"DND5E.AdvancementLevelHeader": "レベル {level}",
-"DND5E.AdvancementLevelAnyHeader": "任意のレベル",
-"DND5E.AdvancementLevelNoneHeader": "レベルなし",
-"DND5E.AdvancementLevelDownConfirmationMessage": "このクラスのレベルを下げることでそのレベルで獲得した選択肢を初期化します。下のチェックボックスを有効にしているときにのみ初期化されます。",
-"DND5E.AdvancementLevelDownConfirmationTitle": "レベル減少確認",
-"DND5E.AdvancementModifyChoices": "選択肢編集",
-"DND5E.AdvancementSaveButton": "成長を保存",
-"DND5E.AdvancementSelectionCreateButton": "成長作成",
-"DND5E.AdvancementSelectionTitle": "成長の種別を選択",
-"DND5E.AdvancementTitle": "成長",
 "DND5E.Advantage": "有利",
 "DND5E.AdvantageMode": "有利モード",
+
+"DND5E.ADVENTURE": {
+  "Finished": {
+    "one": "{adventure}の準備が完了しました。",
+    "other": "{number}件のアドベンチャーの準備が完了しました。"
+  },
+  "ImportAction": {
+    "ActivateScene": "初期シーンを有効化",
+    "CustomizeWorld": "ワールド詳細をカスタマイズ",
+    "DisplayJournal": "はじめにのジャーナルを表示"
+  },
+  "Options": "冒険の設定",
+  "Warning": {
+    "JournalMissing": "{adventure}用に表示するジャーナル項目 `{id}` が見つかりませんでした。",
+    "SceneMissing": "{adventure}用に有効化するシーン `{id}` が見つかりませんでした。"
+  }
+},
+
 "DND5E.Age": "年齢",
 "DND5E.Alignment": "属性",
 "DND5E.AlignmentCE": "混沌にして悪",
@@ -851,6 +998,7 @@
 "DND5E.Amount": "数量",
 "DND5E.Appearance": "外見",
 "DND5E.Apply": "適用",
+"DND5E.AttributeScores": "能力値",
 "DND5E.Attunement": "同調",
 "DND5E.AttunementMax": "同調最大数",
 "DND5E.AttunementNone": "同調 不要",
@@ -880,22 +1028,103 @@
   }
 },
 "DND5E.Armor": "防具",
+
+"DND5E.ARMORCLASS": {
+  "Action": {
+    "Configure": "アーマー・クラスの設定",
+    "CreateFormula": "カスタム式を作成",
+    "DeleteFormula": "カスタム式を削除"
+  },
+  "Calculation": {
+    "Armored": "装備中の防具",
+    "Custom": "カスタム",
+    "Draconic": "竜の防御力",
+    "Label": "計算方法",
+    "Mage": "メイジ・アーマー",
+    "Natural": "外皮",
+    "Unarmored": "防具無し",
+    "UnarmoredBarbarian": "鎧わぬ守り（バーバリアン）",
+    "UnarmoredBard": "鎧わぬ守り（バード）",
+    "UnarmoredMonk": "鎧わぬ守り（モンク）"
+  },
+  "Condition": {
+    "Positive": "{type}を持つこと",
+    "Negative": "{type}を持たないこと"
+  },
+  "Configuration": "設定",
+  "CurrentFormula": "現在の式",
+  "CustomFormulas": {
+    "Empty": "カスタム式がありません。上の<i class=\"fas fa-plus\"></i>ボタンを使用して作成してください。"
+  },
+  "FIELDS": {
+    "attributes": {
+      "ac": {
+        "armor": {
+          "label": "装備中の防具の値"
+        },
+        "base": {
+          "label": "基本アーマー･クラス"
+        },
+        "bonus": {
+          "label": "ACボーナス"
+        },
+        "calc": {
+          "label": "AC計算方法"
+        },
+        "calcs": {
+          "hint": "これらの式はアーマー･クラスの計算に使用されます。",
+          "label": "選択された式"
+        },
+        "cover": {
+          "label": "遮蔽によるAC"
+        },
+        "flat": {
+          "hint": "式で @attributes.ac.flat として使用できる数値です。",
+          "label": "固定値"
+        },
+        "formula": {
+          "label": "追加AC式"
+        },
+        "formulas": {
+          "element": {
+            "armored": {
+              "excluded": "防具なし",
+              "label": "防具あり",
+              "required": "防具必須"
+            },
+            "formula": {
+              "label": "式"
+            },
+            "label": {
+              "label": "ラベル"
+            },
+            "shielded": {
+              "excluded": "盾なし",
+              "label": "盾あり",
+              "required": "盾必須"
+            }
+          },
+          "label": "AC計算式"
+        },
+        "label": "アーマー･クラス",
+        "min": {
+          "label": "最低アーマー･クラス"
+        },
+        "override": {
+          "hint": "計算されたアーマー･クラスの代わりに使用する値です。遮蔽、盾、その他のボーナスは無視されます。",
+          "label": "上書き"
+        },
+        "shield": {
+          "label": "装備中の盾の値"
+        }
+      }
+    }
+  },
+  "Flat": "手動",
+  "Formula": "式"
+},
+
 "DND5E.ArmorClass": "アーマー･クラス",
-"DND5E.ArmorClassEquipment": "装備中の防具",
-"DND5E.ArmorClassFlat": "手動",
-"DND5E.ArmorClassUnarmored": "防具無し",
-"DND5E.ArmorClassNatural": "外皮",
-"DND5E.ArmorClassMage": "メイジ・アーマー",
-"DND5E.ArmorClassMotionless": "静止時のアーマー･クラス",
-"DND5E.ArmorClassDraconic": "竜の防御力",
-"DND5E.ArmorClassUnarmoredMonk": "鎧わぬ守り（モンク）",
-"DND5E.ArmorClassUnarmoredBarbarian": "鎧わぬ守り（バーバリアン）",
-"DND5E.ArmorClassUnarmoredBard": "鎧わぬ守り（バード）",
-"DND5E.ArmorClassCustom": "カスタム",
-"DND5E.ArmorConfig": "アーマー設定",
-"DND5E.ArmorConfigHint": "この上のテキストボックスを変更すれば自動計算を上書きできます。",
-"DND5E.ArmorClassCalculation": "計算方法",
-"DND5E.ArmorClassFormula": "式",
 "DND5E.ArmorHeavyProficiency": "重装鎧",
 "DND5E.ArmorLightProficiency": "軽装鎧",
 "DND5E.ArmorMediumProficiency": "中装鎧",
@@ -915,6 +1144,9 @@
   "FIELDS": {
     "attack": {
       "label": "攻撃の詳細",
+      "abilities": {
+        "label": "能力値の選択肢"
+      },
       "ability": {
         "label": "攻撃能力",
         "hint": "攻撃を行いダメージを決定するために使用される能力。式の中で @mod を使用可能。"
@@ -1019,9 +1251,17 @@
 "DND5E.Background": "背景",
 "DND5E.BackgroundAdd": "背景を追加",
 "DND5E.BackgroundName": "背景名",
+"DND5E.BaseItem": "基本アイテム",
+
+"DND5E.BASE": {
+  "Image": "画像",
+  "Name": "名前"
+},
 
 "DND5E.Bastion": {
   "Action": {
+    "Advance": "拠点ターンを進める",
+    "Maintain": "拠点を維持",
     "BastionTurn": "拠点ターンを進める"
   },
   "Attack": {
@@ -1040,22 +1280,31 @@
     },
     "Title": "拠点への攻撃"
   },
-  "Button": {
-    "Label": "拠点ターンボタンを表示",
-    "Hint": "ゲームのメインインターフェースに拠点ターンを進めるボタンを表示します。"
-  },
   "Configuration": {
     "Name": "拠点",
     "Label": "拠点の設定",
     "Hint": "DMG 2024に記載されている拠点システムの各種設定オプション。"
   },
-  "Confirm": "拠点ターンを1回進めますか？",
-  "Duration": {
-    "Label": "拠点ターンの期間（日数）"
+  "Confirm": {
+    "Advance": "すべての拠点施設の命令進行を{duration}進め、待機中の全施設に維持命令を出し、無効化された施設を修理します。続行しますか？",
+    "Maintain": "待機中のすべての拠点施設に維持命令を出し、無効化された施設を修理します。続行しますか？"
   },
-  "Enabled": {
-    "Label": "拠点機能を有効化",
-    "Hint": "有効化すると、プレイヤーキャラクターはレベル5に達した際にキャラクターシートに新しい「拠点」タブが追加され、施設を建設し、命令を出すことができるようになります。"
+  "FIELDS": {
+    "button": {
+      "hint": "ゲームのメインインターフェースに拠点ターンを進めるボタンを表示します。",
+      "label": "拠点ターンボタンを表示"
+    },
+    "duration": {
+      "label": "拠点ターンの期間（日数）"
+    },
+    "enabled": {
+      "hint": "有効化すると、プレイヤーキャラクターはレベル5に達した際にキャラクターシートに新しい「拠点」タブが追加され、施設を建設し、命令を出すことができるようになります。",
+      "label": "拠点機能を有効化"
+    },
+    "reminder": {
+      "hint": "時間の経過に基づき次の拠点ターンを行う時に、チャットに通知を表示します。",
+      "label": "ターンの自動通知"
+    }
   },
   "Gold": {
     "Claim": "収入を受け取る",
@@ -1063,6 +1312,11 @@
     "Unclaimed": "未受け取り"
   },
   "Label": "拠点",
+  "Reminder": {
+    "Elapsed": "前回の拠点ターンから{time}が経過しました。",
+    "Triggered": "拠点ターンが発生しました。",
+    "Unknown": "前回の拠点ターンからしばらく経過しました。"
+  },
   "Summary": {
     "Gold": "{value}（{claimed}）",
     "NoOrders": "このターン、特殊施設への命令は出されていない。",
@@ -1072,12 +1326,27 @@
     "Cancel": "保留中の取引をキャンセル",
     "Invalid": "保留中の取引を削除すると、取引注文が無効になります。",
     "Pending": "保留中の取引"
-  }
+  },
+  "Button.Hint": "ゲームのメインインターフェースに拠点ターンを進めるボタンを表示します。",
+  "Button.Label": "拠点ターンボタンを表示",
+  "Duration.Label": "拠点ターンの期間（日数）",
+  "Enabled.Hint": "有効化すると、プレイヤーキャラクターはレベル5に達した際にキャラクターシートに新しい「拠点」タブが追加され、施設を建設し、命令を出すことができるようになります。",
+  "Enabled.Label": "拠点機能を有効化"
+},
+
+"DND5E.BEHAVIOR": {
+  "Action": {
+    "Create": "行動を作成",
+    "Delete": "行動を削除"
+  },
+  "Empty": "関連する行動がありません。上の<i class=\"fas fa-plus\"></i>ボタンを使用して作成してください。",
+  "Hint": "これらの行動は、この用途で配置された効果範囲に適用されます。",
+  "Label": "行動"
 },
 
 "DND5E.Biography": "経歴",
 "DND5E.BiographyPublic": "公開経歴",
-"DND5E.BiopgrahyPublicEdit": "公開経歴を編集",
+"DND5E.BiographyPublicEdit": "公開経歴を編集",
 "DND5E.Bonds": "関わり深いもの",
 "DND5E.Bonus": "ボーナス",
 "DND5E.BonusAction": "ボーナスアクション",
@@ -1092,60 +1361,28 @@
     "bonuses": {
       "label": "ボーナス全般",
       "hint": "特定のロールに追加される式として全般的なボーナスを設定します。",
-      "abilities": {
-        "label": "能力値ボーナス全般",
-        "check": {
-          "label": "能力判定ボーナス全般"
-        },
-        "save": {
-          "label": "セーヴボーナス全般"
-        },
-        "skill": {
-          "label": "技能判定ボーナス全般"
-        }
-      },
-      "msak": {
-        "label": "近接呪文ボーナス",
-        "attack": {
-          "label": "近接呪文　攻撃ボーナス"
-        },
-        "damage": {
-          "label": "近接呪文　ダメージボーナス"
-        }
-      },
-      "mwak": {
-        "label": "近接武器ボーナス",
-        "attack": {
-          "label": "近接武器　攻撃ボーナス"
-        },
-        "damage": {
-          "label": "近接武器　ダメージボーナス"
-        }
-      },
-      "rsak": {
-        "label": "遠隔呪文ボーナス",
-        "attack": {
-          "label": "遠隔呪文　攻撃ボーナス"
-        },
-        "damage": {
-          "label": "遠隔呪文　ダメージボーナス"
-        }
-      },
-      "rwak": {
-        "label": "遠隔武器ボーナス",
-        "attack": {
-          "label": "遠隔武器　攻撃ボーナス"
-        },
-        "damage": {
-          "label": "遠隔武器　ダメージボーナス"
-        }
-      },
       "spell": {
         "label": "呪文ボーナス全般",
         "dc": {
           "label": "呪文難易度ボーナス全般"
         }
-      }
+      },
+      "abilities.check.label": "能力判定ボーナス全般",
+      "abilities.label": "能力値ボーナス全般",
+      "abilities.save.label": "セーヴボーナス全般",
+      "abilities.skill.label": "技能判定ボーナス全般",
+      "msak.attack.label": "近接呪文　攻撃ボーナス",
+      "msak.damage.label": "近接呪文　ダメージボーナス",
+      "msak.label": "近接呪文ボーナス",
+      "mwak.attack.label": "近接武器　攻撃ボーナス",
+      "mwak.damage.label": "近接武器　ダメージボーナス",
+      "mwak.label": "近接武器ボーナス",
+      "rsak.attack.label": "遠隔呪文　攻撃ボーナス",
+      "rsak.damage.label": "遠隔呪文　ダメージボーナス",
+      "rsak.label": "遠隔呪文ボーナス",
+      "rwak.attack.label": "遠隔武器　攻撃ボーナス",
+      "rwak.damage.label": "遠隔武器　ダメージボーナス",
+      "rwak.label": "遠隔武器ボーナス"
     }
   }
 },
@@ -1179,6 +1416,13 @@
     "enabled": {
       "hint": "すべてのユーザーがカレンダーUIを表示・カスタマイズできるようにします。",
       "label": "有効"
+    },
+    "dailyRecovery": {
+      "calendar": "カレンダー回復（時間経過による）",
+      "default": "デフォルト（カレンダー有効設定に連動）",
+      "hint": "日・夜明け・夕暮れで回復する使用回数制限を、ワールドのカレンダーに基づいて回復するか、休憩ダイアログで回復するかを制御します。",
+      "label": "日次回復モード",
+      "manual": "手動回復（休憩ダイアログによる）"
     },
     "formatters": {
       "date": {
@@ -1369,11 +1613,23 @@
       "Autumn": "秋",
       "Winter": "冬"
     }
+  },
+  "TimePassage": {
+    "Midnight": "新しい一日が始まりました。",
+    "Sunrise": "日が昇りました。",
+    "Sunset": "日が沈みました。",
+    "SunsetSunrise": "日が沈み、新しい一日の夜明けが訪れました。",
+    "TimePassed": {
+      "one": "{number}が経過しました。",
+      "other": "{number}が経過しました。"
+    },
+    "Title": "時間の経過"
   }
 },
 
 "DND5E.CAST": {
   "Action": {
+    "DropSpell": "ここに呪文をドロップ",
     "RemoveSpell": "呪文を削除"
   },
   "Enchantment": {
@@ -1409,8 +1665,8 @@
         "hint": "発動時に無視する呪文構成要素とタグ。"
       },
       "spellbook": {
-        "label": "呪文書に表示",
-        "hint": "キャラクターシートの「呪文」タブに呪文を表示する。"
+        "label": "呪文タブに表示",
+        "hint": "キャラクターシートの「呪文」タブに呪文を表示します。アイテムは魔法の特性を持ち、同調が必要な場合は同調している必要があります。"
       },
       "uuid": {
         "label": "発動する呪文"
@@ -1458,6 +1714,10 @@
     "properties": {
       "label": "容器の特性"
     }
+  },
+  "UnidentifiedContentsWarning": {
+    "Title": "未識別の容器",
+    "Message": "この容器は未識別です。追加したものは容器が識別されるまで非表示になります。続行しますか？"
   }
 },
 
@@ -1473,6 +1733,24 @@
 },
 "DND5E.Challenge": "脅威度",
 "DND5E.ChallengeRating": "脅威度 (CR)",
+
+"DND5E.CHARACTER": {
+  "FIELDS": {
+    "traits": {
+      "weaponProf": {
+        "mastery": {
+          "bonus": {
+            "label": "追加の武器マスタリー"
+          },
+          "value": {
+            "label": "武器マスタリー"
+          }
+        }
+      }
+    }
+  }
+},
+
 "DND5E.Charged": "チャージ",
 "DND5E.Charges": "チャージ",
 "DND5E.ChatContextDamage": "ダメージを適用",
@@ -1485,7 +1763,34 @@
 "DND5E.ChatFlavor": "フレーバーテキスト",
 
 "DND5E.CHATMESSAGE": {
+  "Action": {
+    "SelectAll": "すべての結果を選択",
+    "SelectFailure": "失敗を選択",
+    "SelectSuccess": "成功を選択"
+  },
   "Activities": "用途",
+  "Button": {
+    "rollAttack": {
+      "Full": "攻撃",
+      "Short": "攻撃"
+    },
+    "rollCheck": {
+      "Full": "能力値判定",
+      "Short": "判定"
+    },
+    "rollDamage": {
+      "Full": "ダメージ",
+      "Short": "ダメージ"
+    },
+    "rollFormula": {
+      "Full": "ロール",
+      "Short": "ロール"
+    },
+    "rollSave": {
+      "Full": "セーヴィング･スロー",
+      "Short": "セーヴ"
+    }
+  },
   "Deltas": {
     "Created": "アイテム作成",
     "Deleted": "アイテム削除",
@@ -1493,10 +1798,26 @@
   },
   "REQUEST": {
     "Action": {
-      "Handle": "要求を処理"
+      "Handle": "要求を処理",
+      "Post": "要求を投稿"
     },
+    "AnyOwner": "いずれかの所有者",
     "Complete": "要求が完了しました",
-    "PartyMembers": "パーティメンバー"
+    "PartyMembers": "パーティメンバー",
+    "Title": "要求"
+  },
+  "Row": {
+    "Actions": "アイテムのアクション",
+    "Additional": "追加のアクション",
+    "Items": "アイテム",
+    "Properties": "アイテムの特性",
+    "Roll": "ダイスロール",
+    "rollCheck": "能力値判定",
+    "rollSave": "セーヴィング･スロー",
+    "Targets": "目標"
+  },
+  "Targets": {
+    "Count": "{number}× {name}"
   },
   "TURN": {
     "NoCombatant": "参戦者が存在しません！"
@@ -1515,6 +1836,10 @@
         "label": "関連する技能や道具",
         "hint": "これらの技能や道具に対する習熟度とボーナスを使って能力判定を行います。"
       },
+      "bonus": {
+        "label": "判定ボーナス",
+        "hint": "この用途で行うすべての判定に加算されるボーナス。"
+      },
       "dc": {
         "label": "難易度",
         "calculation": {
@@ -1525,6 +1850,10 @@
           "label": "難易度の計算式",
           "hint": "判定DCを定義するカスタム式や固定値。"
         }
+      },
+      "visible": {
+        "label": "全員に表示",
+        "hint": "ロールボタンをすべてのプレイヤーのチャットに表示します。"
       }
     }
   },
@@ -1532,8 +1861,6 @@
   "ThisTool": "この道具",
   "Title": "判定"
 },
-
-"DND5E.CheckBonus": "判定ボーナス",
 
 "DND5E.CLASS": {
   "Multiclass": {
@@ -1582,7 +1909,7 @@
 
 "DND5E.COMBAT": {
   "Group": {
-    "ActiveCount": "{current} of {combatants}",
+    "ActiveCount": "{combatants}中{current}",
     "Title": "{name} グループ"
   }
 },
@@ -1680,16 +2007,9 @@
 "DND5E.ConCharmed": "魅了状態",
 "DND5E.ConDeafened": "聴覚喪失状態",
 "DND5E.ConDiseased": "病気状態",
-"DND5E.CONDITIONS": {
-  "RiderConditions": {
-    "label": "追加の状態",
-    "hint": "このアクティブ効果の影響下にある間、目標は次の追加の効果も適用される。"
-  }
-},
 "DND5E.ConExhaustion": "消耗状態",
 "DND5E.ConFrightened": "恐怖状態",
 "DND5E.ConGrappled": "つかまれた状態",
-"DND5E.ConImm": "状態完全耐性",
 "DND5E.ConIncapacitated": "無力状態",
 "DND5E.ConInvisible": "不可視状態",
 "DND5E.ConParalyzed": "麻痺状態",
@@ -1699,23 +2019,52 @@
 "DND5E.ConRestrained": "拘束状態",
 "DND5E.ConStunned": "朦朧状態",
 "DND5E.ConUnconscious": "気絶状態",
+
 "DND5E.Concentration": "集中",
-"DND5E.ConcentrationAbbr": "集",
-"DND5E.ConcentrationBreak": "集中をやめる",
-"DND5E.ConcentrationBreakWarning": "他のキャラクターに適用されている途中の効果の集中をやめるにはGMがログインしている状態が必要です。",
-"DND5E.ConcentrationBonus": "集中ボーナス",
-"DND5E.ConcentrationDuration": "精神集中、最大{duration}まで",
-"DND5E.ConcentratingOn": "'{name}' {type}の集中を維持しています。",
-"DND5E.ConcentratingEndChoice": "一つ以上の効果に集中しています。終了する効果を選んでください。",
-"DND5E.ConcentratingMissingItem": "入れ替わり先の集中が存在しません。",
-"DND5E.ConcentratingLimited": "追加の効果に集中することができません。",
-"DND5E.ConcentrationLimit": "集中上限",
-"DND5E.ConcentratingEnd": "集中をやめるする対象",
-"DND5E.ConcentratingItemless": "無名の集中先",
-"DND5E.ConcentratingWarnLimit": "すでに他の呪文に集中しています！",
-"DND5E.ConcentratingWarnLimitOptional": "このアイテムを使用するには、すでに維持している他の集中をやめる必要があります。",
-"DND5E.ConcentratingWarnLimitZero": "集中を維持することができません！",
-"DND5E.ConcentrationConfigurationHint": "このクリーチャーの集中に関するボーナスを設定します。",
+"DND5E.CONCENTRATION": {
+  "Abbreviation": "集",
+  "Action": {
+    "Break": {
+      "Full": "集中をやめる",
+      "Short": "解除"
+    },
+    "End": "集中を終了"
+  },
+  "Description": "'{name}' {type}の集中を維持しています。",
+  "Duration": {
+    "Scalar": "精神集中、最大{duration}まで",
+    "Special": "精神集中、{durationLc}"
+  },
+  "EndChoice": "複数の発生源による効果に集中しています。終了する効果を選んでください。",
+  "FIELDS": {
+    "attributes": {
+      "concentration": {
+        "label": "精神集中",
+        "limit": { "label": "集中上限" },
+        "roll": {
+          "ability": { "label": "集中の能力値" },
+          "bonus": { "label": "集中ボーナス" },
+          "max": { "label": "集中ロールの最大値" },
+          "min": { "label": "集中ロールの最小値" },
+          "mode": { "label": "集中の有利・不利" }
+        }
+      }
+    }
+  },
+  "Limit": {
+    "Hard": "これ以上の効果に集中できません！",
+    "Optional": "このアイテムを使用するために、維持中の効果の集中を1つ終了できます。",
+    "Reached": "追加の効果に集中することができません。",
+    "Zero": "集中を維持することができません！"
+  },
+  "Lost": "集中が途切れた",
+  "NoSource": "無名の集中先",
+  "Warning": {
+    "BreakWithoutGM": "他のキャラクターに適用されている途中の効果の集中をやめるにはGMがログインしている状態が必要です。",
+    "MissingItem": "集中を終了して置き換える対象の効果が存在しません。"
+  }
+},
+
 "DND5E.ConsumeTitle": "リソース消費",
 "DND5E.ConsumeAmount": "消費数",
 "DND5E.ConsumeHint": {
@@ -1742,6 +2091,42 @@
 "DND5E.CONSUMABLE": {
   "FIELDS": {
     "damage": {
+      "base": {
+        "bonus": {
+          "label": "基本ダメージ・ボーナス"
+        },
+        "custom": {
+          "enabled": {
+            "label": "カスタム基本ダメージ式を使用"
+          },
+          "formula": {
+            "label": "カスタム基本ダメージ式"
+          }
+        },
+        "denomination": {
+          "label": "基本ダメージ・ダイス面"
+        },
+        "number": {
+          "label": "基本ダメージ・ダイス数"
+        },
+        "scaling": {
+          "formula": {
+            "label": "基本ダメージ拡充式"
+          },
+          "mode": {
+            "label": "基本ダメージ拡充モード"
+          },
+          "number": {
+            "label": "基本ダメージ拡充値"
+          }
+        },
+        "types": {
+          "label": "基本ダメージ種別"
+        }
+      },
+      "bonus": {
+        "label": "ダメージボーナス"
+      },
       "label": "矢弾ダメージ",
       "replace": {
         "label": "武器ダメージの置換",
@@ -1863,11 +2248,18 @@
     }
   },
   "Action": {
-    "ConsumeResource": "リソースを消費",
+    "ConsumeResource": {
+      "Full": "リソースを消費",
+      "Short": "消費"
+    },
     "Create": "消費ターゲットを作成",
     "Delete": "消費ターゲットを削除",
-    "RefundResource": "リソースを回復"
+    "RefundResource": {
+      "Full": "リソースを回復",
+      "Short": "回復"
+    }
   },
+  "Empty": "関連する消費がありません。上の<i class=\"fas fa-plus\"></i>ボタンで消費対象を追加してください。",
   "Scaling": {
     "Amount": "量",
     "Automatic": "自動",
@@ -1887,8 +2279,8 @@
       "Label": "用途使用",
       "PromptDecrease": "用途の使用を消費しますか？",
       "PromptIncrease": "用途の使用を回復しますか？",
-      "PromptHintDecrease": "この用途の<strong>{cost}</strong>回を消費します。",
-      "PromptHintIncrease": "この用途の<strong>{cost}</strong>回を回復します。",
+      "PromptHintDecrease": "この用途の{use}を<strong>{cost}</strong>消費します（利用可能：{available} {availableUse}）。",
+      "PromptHintIncrease": "この用途の{use}を<strong>{cost}</strong>回復します。",
       "Warning": "{item}の用途{activity}の使用"
     },
     "Attribute": {
@@ -1896,16 +2288,16 @@
       "NonEmbeddedHint": "消費する属性のパス（例: attributes.exhaustion, spells.pact.value）。",
       "PromptDecrease": "属性を消費しますか？",
       "PromptIncrease": "属性を回復しますか？",
-      "PromptHintDecrease": "<code>{attribute}</code>を<strong>{cost}</strong>減少させます。",
-      "PromptHintIncrease": "<code>{attribute}</code>を<strong>{cost}</strong>増加させます。",
+      "PromptHintDecrease": "<code>{attribute}</code>を<strong>{cost}</strong>減少させます（現在値：{current}）。",
+      "PromptHintIncrease": "<code>{attribute}</code>を<strong>{cost}</strong>増加させます（現在値：{current}）。",
       "Warning": "{attribute}の値"
     },
     "HitDice": {
       "Label": "ヒット･ダイス",
       "PromptDecrease": "ヒット･ダイスを消費しますか？",
       "PromptIncrease": "ヒット･ダイスを回復しますか？",
-      "PromptHintDecrease": "<strong>{cost}</strong>の{denomination}ヒット･ダイスを消費します。",
-      "PromptHintIncrease": "<strong>{cost}</strong>の{denomination}ヒット･ダイスを回復します。",
+      "PromptHintDecrease": "{denomination}の{die}を<strong>{cost}</strong>消費します（残り{available}）。",
+      "PromptHintIncrease": "{denomination}の{die}を<strong>{cost}</strong>回復します。",
       "Warning": "{denomination}ヒット･ダイス"
     },
     "HitDie": {
@@ -1917,8 +2309,8 @@
       "NonEmbeddedHint": "辞典内のアイテムの識別子またはUUID。シート上の一致するアイテムに自動的にリンクされます。",
       "PromptDecrease": "アイテムの使用を消費しますか？",
       "PromptIncrease": "アイテムの使用を回復しますか？",
-      "PromptHintDecrease": "<strong>{cost}</strong>回の{item}使用を消費します。",
-      "PromptHintIncrease": "<strong>{cost}</strong>回の{item}使用を回復します。",
+      "PromptHintDecrease": "{item}の{use}を<strong>{cost}</strong>消費します（利用可能：{available} {availableUse}）。",
+      "PromptHintIncrease": "{item}の{use}を<strong>{cost}</strong>回復します。",
       "Warning": "{name}の使用"
     },
     "Material": {
@@ -1926,7 +2318,7 @@
       "NonEmbeddedHint": "辞典内のアイテムの識別子またはUUID。シート上の一致するアイテムに自動的にリンクされます。",
       "PromptDecrease": "素材を消費しますか？",
       "PromptIncrease": "素材を回復しますか？",
-      "PromptHintDecrease": "{item}の数量を<strong>{cost}</strong>減らします。",
+      "PromptHintDecrease": "{item}の数量を<strong>{cost}</strong>減らします（残り{quantity}）。",
       "PromptHintIncrease": "{item}の数量を<strong>{cost}</strong>増やします。",
       "Warning": "{name}の素材"
     },
@@ -1938,7 +2330,7 @@
       "Label": "呪文スロット",
       "PromptDecrease": "呪文スロットを消費しますか？",
       "PromptIncrease": "呪文スロットを回復しますか？",
-      "PromptHintDecrease": "<strong>{cost}</strong>の{slot}を消費します。",
+      "PromptHintDecrease": "{slot}を<strong>{cost}</strong>消費します（残り{available}）。",
       "PromptHintIncrease": "<strong>{cost}</strong>の{slot}を回復します。",
       "Warning": "{level}スロット"
     },
@@ -1953,7 +2345,7 @@
     "MissingItem": "{item}の用途{activity}によって消費されるように構成されたアイテムが見つかりませんでした。",
     "MissingSpellSlot": "{level}スロットがありません。",
     "None": "{type}を消費できません。{cost}が必要です。",
-    "NotEnough": "{cost}が必要ですが、利用可能なのは{available}しかありません。",
+    "NotEnough": "{type}は{cost}必要ですが、利用可能なのは{available}しかありません。",
     "WillDestroy": "{item}は最後の使用回数を消費し、キャラクターから削除されます。"
   }
 },
@@ -2077,6 +2469,10 @@
             "label": "ダイスの種類",
             "hint": "ロールするダイスの種類。"
           },
+          "modifiers": {
+            "label": "修正値",
+            "hint": "基本ダイスに加算されるロール修正値。"
+          },
           "number": {
             "label": "ダイスの数",
             "hint": "ロールするダイスの数。"
@@ -2107,6 +2503,8 @@
       }
     }
   },
+  "Empty": "ダメージが設定されていません。上の<i class=\"fas fa-plus\"></i>ボタンでダメージ部分を追加してください。",
+  "EmptyExceptBase": "上の<i class=\"fas fa-plus\"></i>ボタンで追加のダメージ部分を追加してください。",
   "Hint": "攻撃やセーヴなしでクリーチャーにダメージを与えます。",
   "Part": {
     "Action": {
@@ -2119,6 +2517,10 @@
     "DescriptionShort": "{type}を用いた武器が有効",
     "Hint": "この武器特性は物理ダメージの抵抗を貫通します。",
     "Label": "物理抵抗貫通"
+  },
+  "Resistance": {
+    "Falling": "落下",
+    "UniqueCategory": "特殊な種別"
   },
   "Scaling": {
     "Half": "隔レベル",
@@ -2145,13 +2547,9 @@
   }
 },
 
-"DND5E.DamImm": "ダメージ完全耐性",
-"DND5E.DamMod": "ダメージ修正",
-"DND5E.DamRes": "ダメージ抵抗",
-"DND5E.DamVuln": "脆弱性",
-
 "DND5E.Damage": "ダメージ",
 "DND5E.DamageApplication": {
+  "Back": "前の画面に戻る",
   "Change": {
     "Modification": "{type} 修正",
     "Immunity": "{type} 完全耐性",
@@ -2160,12 +2558,24 @@
     "Vulnerability": "{type} 脆弱性"
   },
   "Downgrading": "{source} を抵抗へ降格",
-  "Ignoring": "{source} を無視"
+  "Ignoring": "{source} を無視",
+  "Multiplier": "ダメージ倍率",
+  "Section": {
+    "Changes": "この目標への適用内容",
+    "Multiplier": "倍率",
+    "Targets": "このグループの目標"
+  },
+  "State": {
+    "active": "適用済み",
+    "downgrade": "軽減",
+    "ignore": "無視"
+  }
 },
 "DND5E.DamageModification": {
   "Label": "ダメージ修正",
   "Hint": "この種別を持つダメージへ適用される追加ダメージの式を入れてください。「火に対して追加の2d6ダメージを受ける～」などのときに使用します。負の値は受けるダメージを軽減します。",
-  "BypassHint": "この武器特性を持っている武器は斬撃、刺突、殴打（物理）の追加ダメージを無視します。"
+  "BypassHint": "この武器特性を持っている武器は斬撃、刺突、殴打（物理）の追加ダメージを無視します。",
+  "Formatter": "{name}ダメージ修正"
 },
 "DND5E.DamageRoll": "ダメージ･ロール",
 "DND5E.DamageThreshold": "ダメージ限界",
@@ -2175,18 +2585,14 @@
 "DND5E.Dawn": "夜明け",
 "DND5E.Day": "日毎",
 "DND5E.DeathSave": "死亡セーヴ",
-"DND5E.DeathSaveBonus": "死亡セーヴボーナス",
 "DND5E.DeathSaveConfigure": "死亡セーヴ設定",
-"DND5E.DeathSaveCriticalSuccess": "{name} のセーヴィング･スローがクリティカル成功！１HPまで回復しました！",
 "DND5E.DeathSaveHide": "死亡セーヴを隠す",
 "DND5E.DeathSaveShow": "死亡セーヴを表示",
-"DND5E.DeathSaveSuccess": "{name} は、3回の死亡セーヴが成功し、容態が安定しました！",
 "DND5E.DeathSaveSuccessLabel": "死亡セーヴ成功",
 "DND5E.DeathSaveSuccessLabelN.one": "死亡セーヴ成功数：1",
 "DND5E.DeathSaveSuccessLabelN.two": "死亡セーヴ成功数：2",
 "DND5E.DeathSaveSuccessLabelN.few": "死亡セーヴ成功数：3",
 "DND5E.DeathSaveSuccesses": "成功",
-"DND5E.DeathSaveFailure": "{name} は、3回の死亡セーヴが失敗に終わり、死亡しました！",
 "DND5E.DeathSaveFailureLabel": "死亡セーヴ失敗",
 "DND5E.DeathSaveFailureLabelN.one": "死亡セーヴ成功数：1",
 "DND5E.DeathSaveFailureLabelN.two": "死亡セーヴ成功数：2",
@@ -2195,6 +2601,27 @@
 "DND5E.DeathSaveRoll": "死亡セーヴをロールする",
 "DND5E.DeathSavingThrow": "死亡セーヴ",
 "DND5E.DeathSaveUnnecessary": "すでに3回の成功または失敗をしているか、hpが1以上であるため、死亡セーヴをロールする必要はありません。",
+
+"DND5E.DEATH": {
+  "FIELDS": {
+    "attributes": {
+      "death": {
+        "roll": {
+          "bonus": { "label": "死亡セーヴボーナス" },
+          "max": { "label": "死亡セーヴロールの最大値" },
+          "min": { "label": "死亡セーヴロールの最小値" },
+          "mode": { "label": "死亡セーヴの有利・不利" }
+        }
+      }
+    }
+  },
+  "Outcome": {
+    "death": "{name} は、3回の死亡セーヴが失敗に終わり、死亡しました！",
+    "revive": "{name}は死亡セーヴィング･スローにクリティカル成功し、1ヒット･ポイントを回復しました！",
+    "stable": "{name} は、3回の死亡セーヴが成功し、容態が安定しました！"
+  }
+},
+
 "DND5E.Default": "デフォルト",
 "DND5E.DefaultSpecific": "デフォルト（{default}）",
 "DND5E.DefaultAbilityCheck": "デフォルトの能力値判定",
@@ -2234,6 +2661,10 @@
         "label": "集中",
         "hint": "この効果が有効な間、クリーチャーは集中を維持する必要があります。"
       },
+      "expiry": {
+        "label": "終了イベント",
+        "hint": "使用の終了を引き起こすイベント。"
+      },
       "override": {
         "label": "持続時間の上書き",
         "hint": "この用途を使用する際に、アイテムの持続時間ではなくこれらの値を使用します。"
@@ -2261,25 +2692,206 @@
 "DND5E.DurationUnits": "効果時間の単位",
 "DND5E.DurationValue": "効果時間の値",
 "DND5E.Dusk": "夕暮れ",
+
 "DND5E.Effect": "効果",
-"DND5E.Effects": "効果",
 "DND5E.EFFECT": {
   "Action": {
+    "AddChange": "変更を追加",
+    "Apply": "適用",
+    "CreateEffect": "効果を作成",
+    "DeleteEffect": "効果削除",
+    "DeleteChange": "変更を削除",
+    "DisableEffect": "効果を無効化",
+    "DissociateEffect": "効果を解除",
+    "EditChange": "変更を編集",
+    "EditEffect": "効果編集",
+    "EnableEffect": "効果を有効化",
+    "PanToToken": "コマに画面を移動",
+    "RemoveStatus": {
+      "all": "すべての発生源",
+      "label": "発生源"
+    },
+    "Search": "効果を検索",
     "Create": "効果を作成",
     "Delete": "効果を削除",
     "Dissociate": "効果を解除"
   },
+  "AdditionalChanges": "追加の変更",
+  "Application": {
+    "Action": {
+      "ApplyTokens": "選択したコマに適用"
+    },
+    "Header": "効果",
+    "Warning": {
+      "Ownership": "自分が所有していないコマに効果を適用することはできません。"
+    }
+  },
+  "AttributeKeyTooltip": "一般的なキーと使用できる値の一覧は<a href=\"{url}\">Wiki</a>をご覧ください。",
+  "BASE": {
+    "FIELDS": {
+      "changes": {
+        "element": {
+          "conditions": {
+            "hint": "この変更を適用するために満たす必要がある条件。",
+            "label": "変更条件"
+          },
+          "key": {
+            "label": "属性キー"
+          },
+          "phase": {
+            "hint": "データ準備やその他のイベントのうち、変更が適用される時点。",
+            "label": "フェーズ"
+          },
+          "priority": {
+            "label": "優先度"
+          },
+          "replacement": {
+            "label": "置換",
+            "hint": "適用前に値のロールデータのプロパティを置換するかどうかと、誰のデータを使用するかを設定します。"
+          },
+          "type": {
+            "label": "種別"
+          },
+          "value": {
+            "label": "値"
+          }
+        }
+      },
+      "conditions": {
+        "hint": "効果が適用されるタイミングを制御する条件。",
+        "label": "効果条件"
+      },
+      "magical": {
+        "hint": "この効果は魔法的な発生源によるもので、魔法が利用できないときは無効にすべきです。",
+        "label": "魔法的"
+      }
+    }
+  },
+  "Category": {
+    "Temporary": "一時的効果",
+    "Passive": "受動的効果",
+    "Inactive": "未発動効果",
+    "Unavailable": "使用不可効果"
+  },
+  "Change": {
+    "Configuration": "変更の設定",
+    "Group": {
+      "Custom": "カスタム",
+      "DamageApplicationOptions": "ダメージ適用の設定",
+      "Rules": "ルール",
+      "Standard": "標準"
+    },
+    "Key": {
+      "Attack": "攻撃ロール",
+      "Check": "能力値判定",
+      "D20": "D20テスト",
+      "Damage": "ダメージ・ロール",
+      "Healing": "回復ロール",
+      "Save": "セーヴィング･スロー"
+    },
+    "Label": "変更",
+    "Title": "{effect}の変更 #{number}",
+    "Type": {
+      "Advantage": {
+        "Label": "有利モード"
+      },
+      "Bonus": {
+        "Label": "ボーナス"
+      },
+      "DowngradeImmunityResistance": {
+        "Label": "完全耐性と抵抗を軽減"
+      },
+      "IgnoreImmunity": {
+        "Label": "完全耐性を無視"
+      },
+      "IgnoreResistance": {
+        "Label": "抵抗を無視"
+      },
+      "IgnoreVulnerability": {
+        "Label": "脆弱性を無視"
+      },
+      "Maximum": {
+        "Label": "ロールの最大値"
+      },
+      "Minimum": {
+        "Label": "ロールの最小値"
+      }
+    }
+  },
+  "DisabledTooltip": {
+    "Disabled": "この効果はアイテムの用途で選択されているため、一時停止できません。",
+    "Transfer": "この効果はアイテムの用途で選択されているため、アイテムのアクターに常時適用できません。"
+  },
+  "DropHint": "ここにアクティブ効果をドロップ",
   "Empty": "関連する効果がありません。上の<i class=\"fas fa-plus\"></i>ボタンを使用して新規作成するか、ドロップダウンから既存の効果を選択してください。",
+  "Expired": "期限切れ",
+  "Expiry": {
+    "Abbreviation": {
+      "End": "終了",
+      "Start": "開始"
+    },
+    "Group": {
+      "General": "一般",
+      "Specific": "特定"
+    },
+    "Type": {
+      "LongRest": "大休憩の終了時",
+      "ShortRest": "小休憩の終了時",
+      "SourceEnd": "発生源の次のターン終了時",
+      "SourceStart": "発生源の次のターン開始時",
+      "TargetEnd": "目標の次のターン終了時",
+      "TargetStart": "目標の次のターン開始時",
+      "YourEnd": "自分の次のターン終了時",
+      "YourStart": "自分の次のターン開始時"
+    }
+  },
+  "FIELDS": {
+    "statuses": {
+      "label": "状態",
+      "hint": "このアクティブ効果の影響下にある間、目標はこれらの追加の状態にあるものとして扱われます。"
+    }
+  },
   "Label": "利用可能な効果",
+  "New": "新規効果",
+  "Replacement": {
+    "NoChange": "変更なし",
+    "Origin": "発生源",
+    "Target": "目標"
+  },
   "RIDER": {
     "Activity": "付与効果ライダー用途",
-    "Effect": "付与効果ライダー効果"
+    "Effect": "付与効果ライダー効果",
+    "FIELDS": {
+      "rider": {
+        "statuses": {
+          "hint": "このアクティブ効果が適用されると、これらの追加の状態が個別に適用されます。",
+          "label": "追加の状態"
+        }
+      }
+    }
+  },
+  "Status": {
+    "ChangeActive": "有効に変更",
+    "ChangeInactive": "無効に変更",
+    "DeleteDialog": {
+      "hint": "この状態の効果を複数の発生源から受けています。終了する効果を選んでください。",
+      "title": "効果を除去"
+    },
+    "Inactive": "無効",
+    "Passive": "受動",
+    "Temporary": "一時的",
+    "Unavailable": "使用不可"
+  },
+  "Suppressed": {
+    "Hint": "これらを有効にするには、元のアイテムの装備または同調が必要です。"
+  },
+  "Tab": "効果",
+  "Warning": {
+    "DependentsWithoutGM": "{name}を削除すると関連するアイテム、用途、効果も削除されるため、ログイン中のGMが必要です。",
+    "RollCondition": "効果の条件では「roll.」のプロパティを参照できません。効果を適用するには、この条件を個々の変更に移してください。",
+    "StatusCondition": "状態を付与する効果では、状態を条件にすることはできません。効果を適用するには、この条件を個々の変更に移してください。"
   }
 },
-"DND5E.EffectsApplyTokens": "選択したコマに適用",
-"DND5E.EffectApplyWarningConcentration": "他のキャラクターが集中している効果を適用するには、GM 権限が必要です。",
-"DND5E.EffectApplyWarningOwnership": "自分が所有していないコマに効果を適用することはできません。",
-"DND5E.EffectsSearch": "効果を検索",
 
 "DND5E.ENCHANT": {
   "FIELDS": {
@@ -2348,7 +2960,8 @@
   "Enchantment": {
     "Action": {
       "Create": "付与効果を作成",
-      "Delete": "付与効果を削除"
+      "Delete": "付与効果を削除",
+      "Dissociate": "付与効果の関連付けを解除"
     },
     "Active": "{name} (有効)",
     "Empty": "関連する付与効果がありません。上の<i class=\"fas fa-plus\"></i>ボタンを使用して新規作成するか、ドロップダウンから既存の付与効果を選択してください。"
@@ -2384,19 +2997,30 @@
     "Inactive": "無効な付与効果"
   },
   "FIELDS": {
-    "enchantment": {
-      "label": "付与効果設定",
+    "magical": {
+      "hint": "この付与効果は魔法的であり、魔法が利用できないときは無効にすべきです。",
+      "label": "魔法的"
+    },
+    "rider": {
+      "activities": {
+        "hint": "この付与効果が適用されると、目標のアイテムに追加の用途が追加され、付与効果が解除されるとそれらが削除されます。",
+        "label": "追加用途"
+      },
+      "effects": {
+        "hint": "この付与効果が適用されると、目標のアイテムに追加の効果が追加され、付与効果が解除されるとそれらが削除されます。",
+        "label": "追加効果"
+      },
       "items": {
-        "max": {
-          "label": "アイテム制限",
-          "hint": "このタイプの付与効果が一度にアクティブになれる最大数の計算式。"
-        },
-        "period": {
-          "label": "置換期間",
-          "hint": "このタイプの付与効果が異なるアイテムに再度付与できる頻度。"
-        }
-      }
-    }
+        "hint": "この付与効果が適用されると、目標のクリーチャーに新規アイテムが追加され、付与効果が解除されるとそれらが削除されます。",
+        "label": "追加アイテム"
+      },
+      "label": "追加"
+    },
+    "enchantment.items.max.hint": "このタイプの付与効果が一度にアクティブになれる最大数の計算式。",
+    "enchantment.items.max.label": "アイテム制限",
+    "enchantment.items.period.hint": "このタイプの付与効果が異なるアイテムに再度付与できる頻度。",
+    "enchantment.items.period.label": "置換期間",
+    "enchantment.label": "付与効果設定"
   },
   "Items": {
     "Entry": "<em>{actor}</em> の {item}"
@@ -2407,6 +3031,14 @@
     "LongRest": "大休憩",
     "Never": "できない",
     "ShortRest": "小休憩"
+  },
+  "Rider": {
+    "Activity": "付与効果ライダー用途"
+  },
+  "Transfer": {
+    "DisabledTooltip": "この付与効果はアイテムの付与用途で選択されているため、アイテムに直接適用できません。",
+    "Hint": "チェックすると、この付与効果が親アイテムに直接適用されます。",
+    "Label": "アイテムに付与効果を適用"
   },
   "Warning": {
     "NotOnActor": "付与効果はアイテムにのみ追加でき、キャラクターには直接追加できません。",
@@ -2428,6 +3060,44 @@
     "Description": "説明",
     "Loot": "戦利品",
     "Members": "メンバー"
+  }
+},
+
+"DND5E.Encumbrance": "荷重",
+"DND5E.ENCUMBRANCE": {
+  "FIELDS": {
+    "attributes": {
+      "encumbrance": {
+        "bonuses": {
+          "encumbered": {
+            "label": "荷重閾値へのボーナス"
+          },
+          "heavilyEncumbered": {
+            "label": "重荷重閾値へのボーナス"
+          },
+          "maximum": {
+            "label": "最大運搬能力へのボーナス"
+          },
+          "overall": {
+            "label": "すべての荷重閾値へのボーナス"
+          }
+        },
+        "multipliers": {
+          "encumbered": {
+            "label": "荷重閾値の乗数"
+          },
+          "heavilyEncumbered": {
+            "label": "重荷重閾値の乗数"
+          },
+          "maximum": {
+            "label": "最大運搬能力の乗数"
+          },
+          "overall": {
+            "label": "すべての荷重閾値の乗数"
+          }
+        }
+      }
+    }
   }
 },
 
@@ -2489,6 +3159,7 @@
 },
 
 "DND5E.Expertise": "習熟強化",
+"DND5E.Eyes": "目",
 
 "DND5E.FACILITY": {
   "Action": {
@@ -2521,6 +3192,7 @@
       "Label": "基礎アイテムを購入",
       "Hint": "チェックを入れると、基礎アイテムを作製するのではなく通常価格で購入する。"
     },
+    "DropHint": "ここにアイテムをドロップ",
     "Hint": "この施設が現在作製または収穫中のアイテム（該当する場合）。"
   },
   "Description": "説明",
@@ -2671,11 +3343,11 @@
       "Supplement": "購入"
     },
     "Creatures": {
-      "Buy": "購入したい動物を上のスロットに配置し、以下のコストを適切に更新してください。"
+      "Buy": "購入したい動物を上のスロットに配置してください。コストは各動物の価格から計算され、以下で調整できます。"
     },
     "Price": {
       "Label": "基礎価格",
-      "Hint": "販売する在庫を選択し、上記の基礎価格を入力してください。"
+      "Hint": "販売する在庫を選択してください。基礎価格は各アイテムの価格から計算され、上で調整できます。"
     },
     "Sell": {
       "Label": "在庫を売却",
@@ -2687,7 +3359,8 @@
     },
     "Stocked": {
       "Label": "在庫を補充",
-      "Hint": "この施設の在庫を完全に補充するための必要コストを入力してください。"
+      "Hint": "この施設の在庫を完全に補充するための必要コストを入力してください。",
+      "Supplement": "在庫あり"
     }
   },
   "Types": {
@@ -2744,6 +3417,20 @@
   }
 },
 
+"DND5E.FACTION": {
+  "Action": {
+    "AddMember": "メンバーを追加"
+  }
+},
+
+"DND5E.FALLING": {
+  "DamageFlavor": "{distance}落下",
+  "MovementAction": "落下",
+  "Warning": {
+    "NoLandingSurface": "{name}の下に着地できる面がないため、落下させられません。"
+  }
+},
+
 "DND5E.Favorite": "お気に入り",
 "DND5E.FavoriteDrop": "お気に入りをドロップ",
 "DND5E.FavoriteRemove": "お気に入りを削除",
@@ -2755,6 +3442,19 @@
     "cover": {
       "label": "遮蔽",
       "hint": "この乗り物が乗組員に提供する遮蔽の種類。"
+    },
+    "enchant": {
+      "label": "付与効果設定",
+      "items": {
+        "max": {
+          "label": "アイテム制限",
+          "hint": "このタイプの付与効果が一度にアクティブになれる最大数の計算式。"
+        },
+        "period": {
+          "label": "置換期間",
+          "hint": "このタイプの付与効果が異なるアイテムに再度付与できる頻度。"
+        }
+      }
     },
     "properties": {
       "label": "特徴の詳細"
@@ -2798,8 +3498,12 @@
     "Origin": "起源特技"
   },
   "Monster": "モンスター特徴",
-  "Species": "種族特徴",
-  "SpeciesLegacy": "種族特徴",
+  "PietyTrait": "信仰心特性",
+  "Species": {
+    "Label": "種族特徴",
+    "LabelLegacy": "種族特徴",
+    "Lineage": "血統"
+  },
   "SupernaturalGift": {
     "Label": "超自然の賜物",
     "Blessing": "祝福",
@@ -2808,7 +3512,8 @@
   },
   "Vehicle": {
     "Label": "乗り物特徴"
-  }
+  },
+  "SpeciesLegacy": "種族特徴"
 },
 "DND5E.Focus": {
   "Label": "呪文発動焦点具",
@@ -2840,26 +3545,6 @@
   }
 },
 
-"DND5E.EffectCreate": "効果作成",
-"DND5E.EffectToggle": "効果切替",
-"DND5E.EffectEdit": "効果編集",
-"DND5E.EffectEnable": "効果を有効化",
-"DND5E.EffectDelete": "効果削除",
-"DND5E.EffectDisable": "効果を無効化",
-"DND5E.EffectTemporary": "一時的効果",
-"DND5E.EffectPassive": "受動的効果",
-"DND5E.EffectInactive": "未発動効果",
-"DND5E.EffectNew": "新規効果",
-"DND5E.EffectType": {
-  "Inactive": "無効",
-  "Passive": "受動",
-  "Temporary": "一時的",
-  "Unavailable": "使用不可"
-},
-"DND5E.EffectUnavailable": "使用不可効果",
-"DND5E.EffectUnavailableInfo": "元となるアイテムを装備することで使用可能になります",
-"DND5E.Encumbrance": "荷重",
-"DND5E.Eyes": "目",
 "DND5E.Faith": "信仰",
 "DND5E.FeatureActive": "アクティブ",
 "DND5E.FeatureAdd": "特徴の作成",
@@ -2878,15 +3563,34 @@
 "DND5E.Filter": "フィルター",
 "DND5E.FilterClear": "フィルターをクリア",
 "DND5E.FilterGroupCategory": "カテゴリーで分類する",
+"DND5E.FilterGroupFaction": "勢力別にグループ化",
 "DND5E.FilterGroupOrigin": "取得元で分類する",
 "DND5E.FilterGroupAction": "アクション別で分類する",
 "DND5E.FilterNoSpells": "その分類に該当する呪文はありません。",
+
+"DND5E.FILTER": {
+  "Action": {
+    "Edit": "フィルターを編集"
+  },
+  "Empty": "フィルターなし",
+  "Invalid": "無効なフィルター",
+  "Operator": {
+    "And": "かつ",
+    "Not": "でない",
+    "Or": "または"
+  }
+},
+
 "DND5E.NoSpellLevels": "このキャラクターには､呪文を使うクラスのレベルがありませんが､手動で呪文を追加できます。",
 
 "DND5E.FLAGS": {
   "EnhancedDualWielding": {
     "Name": "強化された二刀流",
     "Hint": "両手持ち特性を持たない任意の近接武器でボーナスアクションによる追加攻撃を可能にします。"
+  },
+  "IgnoreArmorSpeedReduction": {
+    "Name": "防具による移動速度低下を無視",
+    "Hint": "筋力要件を満たさずに防具を装備した際の移動速度低下を無視します。"
   }
 },
 
@@ -2915,7 +3619,8 @@
 "DND5E.FlagsReliableTalent": "確かな技術",
 "DND5E.FlagsReliableTalentHint": "習熟ボーナスが足せる能力値判定を行なった時、D20で9以下の出目は10と見なす。",
 "DND5E.FlagsRemarkableAthlete": "抜群の身体能力",
-"DND5E.FlagsRemarkableAthleteHint": "習熟ボーナスが適用されていない､筋力､敏捷力､耐久力の全ての判定に､習熟ボーナスの半分を適用できます。",
+"DND5E.FlagsRemarkableAthleteHint": "イニシアチブ・ロールと〈運動〉判定に有利を得ます。",
+"DND5E.FlagsRemarkableAthleteHintLegacy": "筋力・敏捷力・耐久力の能力値判定とイニシアチブに、切り上げた習熟ボーナスの半分を適用できます。",
 "DND5E.FlagsWeaponCritThreshold": "武器のクリティカル閾値",
 "DND5E.FlagsWeaponCritThresholdHint": "武器のクリティカル可能域を拡大します。",
 "DND5E.FlagsSpellCritThreshold": "呪文クリティカルの閾値",
@@ -2993,8 +3698,9 @@
     }
   },
   "Warning": {
-    "PhysicalItemOnly": "物理的なアイテムのみが対応しています。",
-    "PlaceMembers": "シーンにコマを配置する際にエラーが発生しました。"
+    "PlaceMembers": "シーンにコマを配置する際にエラーが発生しました。",
+    "SupportedItemOnly": "物理アイテムと名声アイテムのみ使用できます。",
+    "PhysicalItemOnly": "物理的なアイテムのみが対応しています。"
   }
 },
 "DND5E.Habitat": {
@@ -3073,7 +3779,10 @@
       }
     }
   },
-  "HealingButton": "回復",
+  "HealingButton": {
+    "Full": "回復",
+    "Short": "回復"
+  },
   "HealingRoll": "回復ロール",
   "Hint": "クリーチャーを回復します。",
   "Title": "回復",
@@ -3090,6 +3799,9 @@
 "DND5E.Height": "身長",
 
 "DND5E.HITPOINTS": {
+  "Bloodied": {
+    "label": "重傷閾値"
+  },
   "Counted": {
     "one": "{number} ヒット･ポイント",
     "other": "{number} ヒット･ポイント"
@@ -3147,15 +3859,31 @@
 "DND5E.Ideals": "尊ぶもの",
 "DND5E.Identified": "識別済",
 "DND5E.Identifier": "識別子",
+"DND5E.IdentifierCustom": "カスタム識別子",
 "DND5E.IdentifierError": "識別子は英文字(a-z)、数字(0-9)、半角ダッシュ(-)、半角アンダースコア(_)のみが使用できます。",
 "DND5E.Identify": "識別",
 "DND5E.Immunities": "完全耐性",
 "DND5E.Initiative": "イニシアチブ",
 "DND5E.InitiativeAbbr": "イニシ",
-"DND5E.InitiativeBonus": "イニシアチブ修正",
 "DND5E.InitiativeRoll": "イニシアチブ判定",
 "DND5E.InitiativeConfig": "イニシアチブ設定",
 "DND5E.InitiativeConfigHint": "このキャラクターに適用されるイニシアチブ修正やボーナスを設定できます。",
+
+"DND5E.INITIATIVE": {
+  "FIELDS": {
+    "attributes": {
+      "init": {
+        "roll": {
+          "bonus": { "label": "イニシアチブボーナス" },
+          "max": { "label": "イニシアチブロールの最大値" },
+          "min": { "label": "イニシアチブロールの最小値" },
+          "mode": { "label": "イニシアチブの有利・不利" }
+        }
+      }
+    }
+  }
+},
+
 "DND5E.Inspiration": "インスピレーション",
 "DND5E.Inventory": "所持品",
 "DND5E.InventorySearch": "所持品を検索",
@@ -3204,20 +3932,13 @@
 "DND5E.ItemLootType": "荷物の種別",
 "DND5E.ItemName": "アイテム名",
 "DND5E.ItemNew": "新規 {type}",
-"DND5E.ItemRarityCommon": "コモン",
-"DND5E.ItemRarityMundane": "非魔法的",
-"DND5E.ItemRarityUncommon": "アンコモン",
-"DND5E.ItemRarityRare": "レア",
-"DND5E.ItemRarityVeryRare": "ヴェリーレア",
-"DND5E.ItemRarityLegendary": "レジェンダリー",
-"DND5E.ItemRarityArtifact": "アーティファクト",
 "DND5E.ItemRechargeCheck": "{name} 再チャージ判定 - {result}",
 "DND5E.ItemRechargeFailure": "失敗！",
 "DND5E.ItemRechargeSuccess": "成功！",
 "DND5E.ItemRecoveryRoll": "{name}は{count}のチャージを回復した",
 "DND5E.ItemLossRoll": "{name}は{count}のチャージを消費した",
 "DND5E.ItemRecoveryRollMax": "{name}はすべてのチャージを回復した",
-"DND5E.ItemRecoveryFormulaWarning": "{name}のチャージを回復できませんでした。式'{formula}'に問題があります。",
+"DND5E.ItemRecoveryFormulaWarning": "{name}の使用回数を回復できませんでした。回復式「{formula}」が無効です（{uuid}）。",
 "DND5E.ItemRequiredStr": "必要筋力",
 "DND5E.Items": "アイテム",
 "DND5E.ItemSiegeProperties": "攻城兵器の特性",
@@ -3256,10 +3977,12 @@
     "Focus": "焦点具",
     "Gear": "装備",
     "Heavy": "重武器",
+    "Hydrating": "水分補給",
     "Light": "軽武器",
     "Loading": "装填",
     "Material": "物質",
     "Magical": "魔法的",
+    "Nutritious": "栄養",
     "Reach": "間合い",
     "Reload": "再装填",
     "Returning": "戻ってくる",
@@ -3272,9 +3995,20 @@
     "Thrown": "投擲",
     "Trait": "受動特徴",
     "TwoHanded": "両手",
+    "UnidentifiedContents": "未識別の内容物を隠す",
     "Versatile": "両用",
     "Verbal": "音声",
     "WeightlessContents": "重さ無し"
+  },
+  "Rarity": {
+    "Artifact": "アーティファクト",
+    "Common": "コモン",
+    "Legendary": "レジェンダリー",
+    "Mundane": "非魔法",
+    "Rare": "レア",
+    "Uncommon": "アンコモン",
+    "Varies": "さまざま",
+    "VeryRare": "ヴェリー・レア"
   },
   "SECTIONS": {
     "Activities": "用途",
@@ -3296,7 +4030,7 @@
     "Next": "次",
     "Previous": "前",
     "Title": "ナビゲーション",
-    "Up": "Up"
+    "Up": "上へ"
   }
 },
 
@@ -3320,6 +4054,10 @@
     "Standard": "標準的な言語"
   },
   "Communication": {
+    "Formatter": {
+      "Units": "{name}の単位",
+      "Value": "{name}の距離"
+    },
     "Label": "遠隔会話",
     "Telepathy": "テレパシー"
   },
@@ -3373,7 +4111,10 @@
 
 "DND5E.LegendaryResistance": {
   "Action": {
-    "Resist": "伝説的抵抗"
+    "Resist": {
+      "Full": "伝説的抵抗",
+      "Short": "抵抗"
+    }
   },
   "Label": "伝説的抵抗",
   "LabelPl": "伝説的抵抗",
@@ -3421,14 +4162,6 @@
 "DND5E.Minimum": "最低",
 "DND5E.Method": "方法",
 "DND5E.Modifier": "修正値",
-"DND5E.ModuleArtConfigH": "Modが提供している素材のうち、どちらを使用するのか設定できます。",
-"DND5E.ModuleArtConfigL": "画像素材設定",
-"DND5E.ModuleArtConfigN": "提供素材",
-"DND5E.ModuleArtConfigPortraits": "立ち絵画像",
-"DND5E.ModuleArtConfigTokens": "コマ画像",
-"DND5E.ModuleArtPriorityDecrease": "優先度を上げる",
-"DND5E.ModuleArtPriorityHint": "使用されるアートのソースを矢印で調整出来ます。同じコマに対する複数のソース置き換えが発生した場合、優先度が高い方から適用されます。",
-"DND5E.ModuleArtPriorityIncrease": "優先度を下げる",
 "DND5E.Multiple": "複数",
 "DND5E.Multiplier": "倍率",
 "DND5E.MythicActionLabel": "神話アクション",
@@ -3503,6 +4236,18 @@
 "DND5E.PassivePerception": "受動知覚",
 "DND5E.Period": "期間",
 "DND5E.PersonalityTraits": "人格的特徴",
+
+"DND5E.PIETY": {
+  "Configure": "信仰心の設定",
+  "Label": "信仰心",
+  "FIELDS": {
+    "value": {
+      "label": "信仰心スコア",
+      "hint": "このキャラクターの現在の信仰心スコア。"
+    }
+  }
+},
+
 "DND5E.Portrait": "立ち絵",
 "DND5E.Prepared": "要準備",
 "DND5E.Preparation": "準備",
@@ -3511,19 +4256,28 @@
   "FIELDS": {
     "prerequisites": {
       "items": {
+        "display": "{items}",
         "hint": "このアイテムを選択する前にキャラクターが所持している必要があるアイテムの識別子。",
         "label": "必要なアイテム"
       },
       "label": "前提条件",
       "level": {
+        "display": "レベル{level}以上",
+        "displayLegacy": "{levelOrdinal}レベル",
         "hint": "レベルアップ時、この特徴を選ぶのに必要な最低のキャラクターレベル。",
         "label": "必要なレベル"
       },
       "repeatable": {
+        "display": "まだ取得していない",
         "hint": "この特徴を複数回取ることができる。",
         "label": "複数回取得可"
       }
     }
+  },
+  "Status": {
+    "Invalid": "前提条件を満たしていません",
+    "Unknown": "前提条件を確認できません",
+    "Valid": "前提条件を満たしています"
   },
   "Warning": {
     "InvalidLevel": "レベル{level}以上である必要があります",
@@ -3604,6 +4358,26 @@
 "DND5E.RecoveryFormula": "回復式",
 
 "DND5E.REGIONBEHAVIORS": {
+  "APPLYACTIVEEFFECT": {
+    "FIELDS": {
+      "dispositions": {
+        "hint": "設定すると、これらの態度のコマにのみ効果を適用します。",
+        "label": "態度"
+      },
+      "effects": {
+        "hint": "リージョン内のコマに適用される効果。",
+        "label": "効果"
+      },
+      "sizes": {
+        "hint": "設定すると、これらのサイズのコマにのみ効果を適用します。",
+        "label": "サイズ"
+      },
+      "types": {
+        "hint": "設定すると、これらのクリーチャー種別のコマにのみ効果を適用します。",
+        "label": "種別"
+      }
+    }
+  },
   "DIFFICULTTERRAIN": {
     "FIELDS": {
       "ignoredDispositions": {
@@ -3709,6 +4483,28 @@
   }
 },
 
+"DND5E.RENOWN": {
+  "Action": {
+    "AddModifier": "名声の修正値を追加",
+    "DeleteModifier": "名声の修正値を削除"
+  },
+  "Empty": "名声の修正値はまだありません。上の<i class=\"fas fa-plus\"></i>ボタンで追加してください。",
+  "FIELDS": {
+    "modifiers": {
+      "element": {
+        "faction.label": "勢力",
+        "value": {
+          "label": "値",
+          "placeholder": "0"
+        }
+      },
+      "label": "修正値"
+    }
+  },
+  "Search": "名声を検索",
+  "Unknown": "不明"
+},
+
 "DND5E.Remaining": "残",
 "DND5E.RequiredMaterials": "物質要素",
 "DND5E.Requirements": "必要条件",
@@ -3723,6 +4519,11 @@
 
 "DND5E.REST": {
   "Configuration": "休憩設定",
+  "Duration": {
+    "Hint": "休憩中に経過させる時間。",
+    "Label": "効果時間",
+    "UntilSunrise": "日の出まで休憩"
+  },
   "HitDice": {
     "AutoSpend": {
       "Hint": "HPが最大値まで回復するように自動的にヒット･ダイスを消費し続けます。",
@@ -3791,6 +4592,121 @@
 "DND5E.RitualAbbr": "儀",
 
 "DND5E.ROLL": {
+  "Bonus": "ロールボーナス",
+  "Description": {
+    "ability": "ロールの能力値",
+    "attack": {
+      "classification": "攻撃の分類",
+      "mode": "攻撃モード",
+      "type": "攻撃の種類"
+    },
+    "damage": {
+      "type": "ダメージ種別"
+    },
+    "proficient": "習熟",
+    "skill": "ロールした技能",
+    "tool": "ロールした道具",
+    "type": "ロール種別"
+  },
+  "FIELDS": {
+    "rolls": {
+      "ability": {
+        "check": {
+          "bonus": { "label": "能力値判定全般ボーナス" },
+          "max": { "label": "能力値判定全般ロールの最大値" },
+          "min": { "label": "能力値判定全般ロールの最小値" },
+          "mode": { "label": "能力値判定全般の有利・不利" },
+          "proficiency": { "label": "能力値判定全般の習熟" }
+        },
+        "label": "能力値ロールの修正",
+        "save": {
+          "bonus": { "label": "能力値セーヴ全般ボーナス" },
+          "max": { "label": "能力値セーヴ全般ロールの最大値" },
+          "min": { "label": "能力値セーヴ全般ロールの最小値" },
+          "mode": { "label": "能力値セーヴ全般の有利・不利" },
+          "proficiency": { "label": "能力値セーヴ全般の習熟" }
+        },
+        "skill": {
+          "bonus": { "label": "技能判定全般ボーナス" },
+          "max": { "label": "技能判定全般ロールの最大値" },
+          "min": { "label": "技能判定全般ロールの最小値" },
+          "mode": { "label": "技能判定全般の有利・不利" },
+          "proficiency": { "label": "技能判定全般の習熟" }
+        },
+        "tool": {
+          "bonus": { "label": "道具判定全般ボーナス" },
+          "max": { "label": "道具判定全般ロールの最大値" },
+          "min": { "label": "道具判定全般ロールの最小値" },
+          "mode": { "label": "道具判定全般の有利・不利" },
+          "proficiency": { "label": "道具判定全般の習熟" }
+        }
+      },
+      "attack": {
+        "bonus": { "label": "攻撃全般ボーナス" },
+        "label": "攻撃ロールの修正",
+        "max": { "label": "攻撃全般ロールの最大値" },
+        "min": { "label": "攻撃全般ロールの最小値" },
+        "mode": { "label": "攻撃全般の有利・不利" },
+        "msak": {
+          "bonus": { "label": "近接呪文攻撃ボーナス" },
+          "max": { "label": "近接呪文攻撃ロールの最大値" },
+          "min": { "label": "近接呪文攻撃ロールの最小値" },
+          "mode": { "label": "近接呪文攻撃の有利・不利" }
+        },
+        "mwak": {
+          "bonus": { "label": "近接武器攻撃ボーナス" },
+          "max": { "label": "近接武器攻撃ロールの最大値" },
+          "min": { "label": "近接武器攻撃ロールの最小値" },
+          "mode": { "label": "近接武器攻撃の有利・不利" }
+        },
+        "rsak": {
+          "bonus": { "label": "遠隔呪文攻撃ボーナス" },
+          "max": { "label": "遠隔呪文攻撃ロールの最大値" },
+          "min": { "label": "遠隔呪文攻撃ロールの最小値" },
+          "mode": { "label": "遠隔呪文攻撃の有利・不利" }
+        },
+        "rwak": {
+          "bonus": { "label": "遠隔武器攻撃ボーナス" },
+          "max": { "label": "遠隔武器攻撃ロールの最大値" },
+          "min": { "label": "遠隔武器攻撃ロールの最小値" },
+          "mode": { "label": "遠隔武器攻撃の有利・不利" }
+        }
+      },
+      "damage": {
+        "label": "ダメージ・ロールの修正",
+        "msak": {
+          "bonus": { "label": "近接呪文攻撃のダメージボーナス" }
+        },
+        "mwak": {
+          "bonus": { "label": "近接武器攻撃のダメージボーナス" }
+        },
+        "rsak": {
+          "bonus": { "label": "遠隔呪文攻撃のダメージボーナス" }
+        },
+        "rwak": {
+          "bonus": { "label": "遠隔武器攻撃のダメージボーナス" }
+        }
+      }
+    }
+  },
+  "Formatter": {
+    "AdvantageMode": "{name}の有利モード",
+    "Bonus": "{name}ロールボーナス",
+    "Maximum": "{name}ロールの最大値",
+    "Minimum": "{name}ロールの最小値",
+    "ModifierAbility": "{name}の修正値能力値"
+  },
+  "Generic": {
+    "D20": {
+      "bonus": { "label": "ロールボーナス" },
+      "max": { "label": "ロールの最大値" },
+      "min": { "label": "ロールの最小値" },
+      "mode": { "label": "有利モード" }
+    },
+    "Damage": {
+      "bonus": { "label": "ダメージボーナス" }
+    }
+  },
   "Range": {
     "Label": "ロール範囲",
     "Maximum": "ロールの最大値",
@@ -3808,6 +4724,7 @@
 },
 "DND5E.RollExample": "例 +1d4",
 "DND5E.RollMode": "ロールモード",
+"DND5E.RollModifiers": "修正値",
 "DND5E.RollSituationalBonus": "状況ボーナス有？",
 "DND5E.Rule": {
   "Tooltip": "ツールチップ",
@@ -3828,6 +4745,9 @@
     },
     "ignoredDifficultTerrain": {
       "label": "無視する移動困難な地形"
+    },
+    "multiplier": {
+      "label": "移動乗数"
     },
     "special": {
       "label": "特殊移動"
@@ -3883,8 +4803,15 @@
         "label": "判定能力値",
         "hint": "セーヴを試みるためにロールしなければならない能力値。"
       },
+      "bonus": {
+        "label": "セーヴボーナス",
+        "hint": "この用途で行うすべてのセーヴィング・スローに加算されるボーナス。"
+      },
       "dc": {
         "label": "難易度",
+        "bonus": {
+          "label": "DCボーナス"
+        },
         "calculation": {
           "label": "難易度の計算",
           "hint": "難易度クラスを計算するために使用する方法や能力。"
@@ -3895,6 +4822,10 @@
         },
         "CustomFormula": "カスタム計算式",
         "DefaultFormula": "8 + @mod + @prof"
+      },
+      "visible": {
+        "label": "全員に表示",
+        "hint": "ロールボタンをすべてのプレイヤーのチャットに表示します。"
       }
     }
   },
@@ -3906,7 +4837,6 @@
   }
 },
 
-"DND5E.SaveBonus": "セーヴ・ボーナス",
 "DND5E.SaveGlobalBonusHint": "このボーナスはこのキャラクターのすべてのセーヴに加算されます。",
 "DND5E.Scroll": {
   "CreateFrom": "{spell}呪文から巻物作成",
@@ -3934,11 +4864,14 @@
 "DND5E.Shape": "形状",
 
 "DND5E.SheetClass": {
+  "ActiveEffect": "D&D 5e アクティブ効果シート",
+  "AdventureImporter": "D&D 5e アドベンチャー・インポーター",
   "Character": "D&D5版 キャラクターシート",
   "ClassSummary": "D&D5版 クラス概要シート",
   "Container": "D&D5版 容器シート",
   "DifficultTerrain": "D&D5版 移動困難な地形シート",
   "Encounter": "D&D5版 遭遇シート",
+  "Faction": "D&D 5e勢力シート",
   "Group": "D&D5版 グループシート",
   "Item": "D&D5版 アイテムシート",
   "JournalEntry": "D&D5版 資料シート",
@@ -3988,6 +4921,23 @@
 "DND5E.SizeTinyAbbr": "超小",
 
 "DND5E.SKILL": {
+  "FIELDS": {
+    "skills": {
+      "element": {
+        "roll": {
+          "bonus": { "label": "技能判定ボーナス" },
+          "max": { "label": "技能判定ロールの最大値" },
+          "min": { "label": "技能判定ロールの最小値" },
+          "mode": { "label": "技能判定の有利・不利" }
+        }
+      }
+    }
+  },
+  "Formatter": {
+    "CheckBonus": "{name}判定ボーナス",
+    "PassiveBonus": "受動{name}ボーナス",
+    "Proficiency": "{name}習熟"
+  },
   "SECTIONS": {
     "Details": "{label}の詳細",
     "Bonuses": {
@@ -4028,7 +4978,6 @@
 "DND5E.SkillConfigure": "技能設定",
 "DND5E.SkillsConfig": "技能の設定",
 "DND5E.SkillBonuses": "技能ボーナス",
-"DND5E.SkillBonusCheck": "判定修正値",
 "DND5E.SkillBonusPassive": "受動ボーナス",
 "DND5E.SkillConfigurationHint": "技能の習熟とボーナス設定",
 "DND5E.SkillGlobalBonusCheckHint": "このボーナスはこのキャラクターが行うすべての技能に加算されます。",
@@ -4254,6 +5203,11 @@
 "DND5E.SpellUsage": "呪文の使用",
 "DND5E.Spellbook": "呪文書",
 "DND5E.Spent": "消費済み",
+"DND5E.SplitStack": {
+  "Action": "分割",
+  "Title": "スタックを分割"
+},
+
 "DND5E.StartingEquipment": {
   "Title": "初期装備品",
   "Action": {
@@ -4293,6 +5247,7 @@
 "DND5E.SubclassDuplicateError": "このキャラクターにはすでに同じ識別子「{identifier}」のサブクラスが存在しています。",
 "DND5E.SubclassMismatchWarn": "サブクラス「{name}」に対応する識別子「{class}」を持った親クラスが存在しません。",
 "DND5E.SubclassName": "サブクラス名",
+"DND5E.SubclassOf": "{class}のサブクラス",
 "DND5E.Subtype": "種別",
 "DND5E.Summary": "概要",
 
@@ -4331,6 +5286,14 @@
     "creatureTypes": {
       "label": "クリーチャーの種別",
       "hint": "召喚されたクリーチャーはこの種別に変更されます。複数の種別が選択されている場合、プレイヤーは召喚時にこれらの種別から選択できます。"
+    },
+    "flat": {
+      "attack": {
+        "label": "固定攻撃ボーナス"
+      },
+      "save": {
+        "label": "固定セーヴDC"
+      }
     },
     "match": {
       "ability": {
@@ -4419,6 +5382,9 @@
     "Label": "クリーチャーの変更点",
     "Hint": "召喚されるクリーチャーに対して行われる変更点。以下の計算式で使用される@参照はすべて召喚者のデータに基づきます。召喚されたクリーチャーのデータは@summonで参照できます（例: @summon.attributes.hd.max でクリーチャーのヒット･ダイス数を参照）。"
   },
+  "DamageChanges": {
+    "Label": "ダメージの変更"
+  },
   "Hint": "シーンに新しいクリーチャーを召喚します。",
   "ItemChanges": {
     "Label": "アイテムの変更点",
@@ -4444,6 +5410,7 @@
   "Warning": {
     "NoOwnership": "召喚するには '{actor}' の所有権限が必要です。",
     "NoProfile": "'{item}' の召喚プロファイル {profileId} が見つかりません。",
+    "PlaceTokens": "シーンへの召喚物の配置中にエラーが発生しました。",
     "Wildcard": "ワイルドカードの画像パスを持つクリーチャーを召喚するには「ファイル・ブラウザの使用」権限が必要です。"
   }
 },
@@ -4454,9 +5421,54 @@
 "DND5E.Supply": "供給",
 "DND5E.Suppressed": "抑制中",
 
+"DND5E.TABLEOFCONTENTS": {
+  "Action": {
+    "Configure": "目次の設定"
+  },
+  "FIELDS": {
+    "order": {
+      "label": "順序"
+    },
+    "position": {
+      "label": "位置"
+    },
+    "showPages": {
+      "label": "ページを表示"
+    },
+    "title": {
+      "label": "タイトル上書き"
+    },
+    "type": {
+      "label": "種別"
+    }
+  },
+  "HiddenPages": "非表示ページ",
+  "HideAllPages": "すべてのページを隠す",
+  "JournalEntry": "ジャーナル項目",
+  "NoFolder": "フォルダなし",
+  "Special": {
+    "After": "{chapter}の後",
+    "End": "目次の末尾"
+  },
+  "Title": "目次",
+  "Type": {
+    "Appendix": "付録",
+    "Chapter": "章",
+    "Header": "ヘッダ",
+    "Special": "特殊"
+  },
+  "Warning": {
+    "DuplicateHeader": "ヘッダ種別の項目は1つだけ設定できます。",
+    "DuplicatePosition": "各章と付録には一意の位置の値が必要です。"
+  }
+},
+
 "DND5E.TARGET": {
   "Action": {
-    "PlaceTemplate": "定規テンプレートを配置"
+    "PlaceTemplate": {
+      "Full": "定規テンプレートを配置",
+      "Short": "範囲"
+    }
   },
   "Count": {
     "Any": "任意",
@@ -4537,8 +5549,8 @@
         "any": "任意の味方",
         "each": "それぞれの味方",
         "every": "全ての味方",
-        "one": "{number} 味方",
-        "other": "{number} 味方"
+        "one": "味方",
+        "other": "味方"
       }
     },
     "Any": {
@@ -4547,8 +5559,8 @@
     "Circle": {
       "Label": "球形",
       "Counted": {
-        "one": "{number} 球形",
-        "other": "{number} 球形",
+        "one": "球形",
+        "other": "球形",
         "oneSized": "{sizes} 球形",
         "otherSized": "{number} {sizes} 球形"
       }
@@ -4556,8 +5568,8 @@
     "Cone": {
       "Label": "円錐",
       "Counted": {
-        "one": "{number} 円錐",
-        "other": "{number} 円錐",
+        "one": "円錐",
+        "other": "円錐",
         "oneSized": "{sizes} 円錐",
         "otherSized": "{number} {sizes} 円錐"
       }
@@ -4568,8 +5580,8 @@
         "any": "任意のクリーチャー",
         "each": "それぞれのクリーチャー",
         "every": "全てのクリーチャー",
-        "one": "{number} クリーチャー",
-        "other": "{number} クリーチャー"
+        "one": "クリーチャー",
+        "other": "クリーチャー"
       }
     },
     "CreatureOrObject": {
@@ -4578,15 +5590,15 @@
         "any": "任意のクリーチャーまたは物体",
         "each": "それぞれのクリーチャーまたは物体",
         "every": "全てのクリーチャーまたは物体",
-        "one": "{number} クリーチャー・物体",
-        "other": "{number} クリーチャー・物体"
+        "one": "クリーチャー・物体",
+        "other": "クリーチャー・物体"
       }
     },
     "Cube": {
       "Label": "立方体",
       "Counted": {
-        "one": "{number} 立方体",
-        "other": "{number} 立方体",
+        "one": "立方体",
+        "other": "立方体",
         "oneSized": "{sizes} 立方体",
         "otherSized": "{number} {sizes} 立方体"
       }
@@ -4594,8 +5606,8 @@
     "Cylinder": {
       "Label": "円筒形",
       "Counted": {
-        "one": "{number} 円筒形",
-        "other": "{number} 円筒形",
+        "one": "円筒形",
+        "other": "円筒形",
         "oneSized": "{sizes} 円筒形",
         "otherSized": "{number} {sizes} 円筒形"
       }
@@ -4603,8 +5615,8 @@
     "Emanation": {
       "Label": "放射状",
       "Counted": {
-        "one": "{number} 放射状",
-        "other": "{number} 放射状",
+        "one": "放射状",
+        "other": "放射状",
         "oneSized": "{sizes} 放射状",
         "otherSized": "{number} {sizes} 放射状"
       }
@@ -4615,15 +5627,15 @@
         "any": "任意の敵",
         "each": "それぞれの敵",
         "every": "全ての敵",
-        "one": "{number} 敵",
-        "other": "{number} 敵"
+        "one": "敵",
+        "other": "敵"
       }
     },
     "Line": {
       "Label": "直線",
       "Counted": {
-        "one": "{number} 直線",
-        "other": "{number} 直線",
+        "one": "直線",
+        "other": "直線",
         "oneSized": "{sizes} 直線",
         "otherSized": "{number} {sizes} 直線"
       }
@@ -4634,17 +5646,26 @@
         "any": "任意の物体",
         "each": "それぞれの物体",
         "every": "全ての物体",
-        "one": "物体{number}つ",
-        "other": "物体{number}つ"
+        "one": "物体",
+        "other": "物体"
       }
     },
     "Radius": {
       "Label": "半径",
       "Counted": {
-        "one": "{number} 半径",
-        "other": "{number} 半径",
+        "one": "半径",
+        "other": "半径",
         "oneSized": "{sizes} 半径",
         "otherSized": "{number} {sizes} 半径"
+      }
+    },
+    "Ring": {
+      "Label": "リング",
+      "Counted": {
+        "one": "リング",
+        "other": "リング",
+        "oneSized": "{sizes}リング",
+        "otherSized": "{number}個の{sizes}リング"
       }
     },
     "Self": {
@@ -4656,15 +5677,15 @@
         "any": "任意の空間",
         "each": "それぞれの空間",
         "every": "全ての空間",
-        "one": "{number} 空間",
-        "other": "{number} 空間"
+        "one": "空間",
+        "other": "空間"
       }
     },
     "Sphere": {
       "Label": "球体",
       "Counted": {
-        "one": "{number} 球体",
-        "other": "{number} 球体",
+        "one": "球体",
+        "other": "球体",
         "oneSized": "{sizes} 球体",
         "otherSized": "{number} {sizes} 球体"
       }
@@ -4675,15 +5696,15 @@
         "any": "任意の{special}",
         "each": "それぞれの{special}",
         "every": "全ての{special}",
-        "one": "{number} {special}",
-        "other": "{number} {special}"
+        "one": "{special}",
+        "other": "{special}"
       }
     },
     "Square": {
       "Label": "正方形",
       "Counted": {
-        "one": "{number} 正方形",
-        "other": "{number} 正方形",
+        "one": "正方形",
+        "other": "正方形",
         "oneSized": "{sizes} 正方形",
         "otherSized": "{number} {sizes} 正方形"
       }
@@ -4694,15 +5715,15 @@
         "any": "任意の目標",
         "each": "それぞれの目標",
         "every": "全ての目標",
-        "one": "目標{number}つ",
-        "other": "目標{number}つ"
+        "one": "目標",
+        "other": "目標"
       }
     },
     "Wall": {
       "Label": "壁",
       "Counted": {
-        "one": "{number} 壁",
-        "other": "{number} 壁",
+        "one": "壁",
+        "other": "壁",
         "oneSized": "{sizes} 壁",
         "otherSized": "{number} {sizes} 壁"
       }
@@ -4713,13 +5734,43 @@
         "any": "任意の同意するクリーチャー",
         "each": "それぞれの同意するクリーチャー",
         "every": "全ての同意するクリーチャー",
-        "one": "{number} 同意するクリーチャー",
-        "other": "{number} 同意するクリーチャー"
+        "one": "同意するクリーチャー",
+        "other": "同意するクリーチャー"
       }
     }
   },
   "Warning": {
     "PlaceTemplate": "定規テンプレートの配置に失敗しました。"
+  }
+},
+
+"DND5E.TELEPORT": {
+  "Action": {
+    "Teleport": "テレポート"
+  },
+  "FIELDS": {
+    "teleport": {
+      "label": "距離",
+      "hint": "テレポートの最大距離を設定します。",
+      "override": {
+        "label": "上書き",
+        "hint": "用途の通常の射程を上書きし、テレポートの最大距離を手動で設定します。"
+      },
+      "units": {
+        "label": "距離単位"
+      },
+      "value": {
+        "label": "最大距離"
+      }
+    }
+  },
+  "Hint": "選択した目的地へコマをテレポートさせます。",
+  "SECTIONS": {
+    "Teleport": "テレポート"
+  },
+  "Title": "テレポート",
+  "Warning": {
+    "InvalidDistance": "対応する移動単位のないシーンではテレポートを使用できません。"
   }
 },
 
@@ -4751,15 +5802,50 @@
 "DND5E.TimeYear": "年",
 "DND5E.TMP": "一時",
 "DND5E.ToHit": "攻撃",
+
+"DND5E.TOKEN": {
+  "Attribute": {
+    "Label": "コマ：{attribute}",
+    "LightBrightRadius": "明るい光の半径",
+    "LightDimRadius": "薄暗い光の半径"
+  },
+  "LockScale": {
+    "Hint": "アクターのサイズが小型の場合にコマの表示倍率が調整されないようにします。",
+    "Label": "表示倍率を固定"
+  },
+  "LockSize": {
+    "Hint": "ロックを解除すると、このコマの寸法を手動で入力でき、クリーチャーのサイズに基づく自動調整が行われなくなります。",
+    "Label": "サイズを固定"
+  }
+},
+
 "DND5E.Tokens": {
   "NoneSelected": "コマが選択されていません",
   "NoneTargeted": "コマがターゲットされていません",
+  "NoTargets": "目標なし",
   "Selected": "選択",
   "Targeted": "ターゲット"
 },
+
 "DND5E.ToggleDescription": "説明の切り替え",
 
 "DND5E.TOOL": {
+  "FIELDS": {
+    "tools": {
+      "element": {
+        "roll": {
+          "bonus": { "label": "道具判定ボーナス" },
+          "max": { "label": "道具判定ロールの最大値" },
+          "min": { "label": "道具判定ロールの最小値" },
+          "mode": { "label": "道具判定の有利・不利" }
+        }
+      }
+    }
+  },
+  "Formatter": {
+    "CheckBonus": "{name}判定ボーナス",
+    "Proficiency": "{name}習熟"
+  },
   "SECTIONS": {
     "Details": "{label}の詳細",
     "Bonuses": {
@@ -4787,47 +5873,92 @@
 "DND5E.ToolPromptTitle": "{tool}判定",
 "DND5E.ToolThieves": "盗賊道具",
 "DND5E.ToolVehicle": "乗り物(地上/水上)",
-"DND5E.TraitAll": "すべての{category}",
-"DND5E.TraitArmorPlural.one": "防具訓練",
-"DND5E.TraitArmorPlural.other": "防具訓練",
-"DND5E.TraitArmorProf": "防具訓練",
-"DND5E.TraitArmorLegacyPlural.one": "防具習熟",
-"DND5E.TraitArmorLegacyPlural.other": "防具習熟",
-"DND5E.TraitArmorLegacyProf": "防具習熟",
-"DND5E.TraitCIPlural.one": "状態完全耐性",
-"DND5E.TraitCIPlural.other": "状態完全耐性",
-"DND5E.TraitConfig": "{trait}設定",
-"DND5E.TraitConfigChooseAnyCounted": "任意の{type}{count}つ",
-"DND5E.TraitConfigChooseAnyUncounted": "任意の{type}",
-"DND5E.TraitConfigChooseList": "以下から{count}つ選択；{list}",
-"DND5E.TraitConfigChooseOther": "他から{count}つ選択；{type}",
-"DND5E.TraitConfigChooseWrapper": "{choices}",
-"DND5E.TraitDIPlural.one": "ダメージ完全耐性",
-"DND5E.TraitDIPlural.other": "ダメージ完全耐性",
-"DND5E.TraitDMPlural.one": "ダメージ修正",
-"DND5E.TraitDMPlural.other": "ダメージ修正",
-"DND5E.TraitDRPlural.one": "ダメージ抵抗",
-"DND5E.TraitDRPlural.other": "ダメージ抵抗",
-"DND5E.TraitDVPlural.one": "ダメージ脆弱性",
-"DND5E.TraitDVPlural.other": "ダメージ脆弱性",
-"DND5E.TraitGenericPlural.one": "特性",
-"DND5E.TraitGenericPlural.other": "特性",
-"DND5E.TraitLanguagesPlural.one": "言語",
-"DND5E.TraitLanguagesPlural.other": "言語",
-"DND5E.TraitSave": "保存",
-"DND5E.TraitSavesPlural.one": "セーヴ習熟",
-"DND5E.TraitSavesPlural.other": "セーヴ習熟",
-"DND5E.TraitSelectorSpecial": "その他 (;で区切る)",
-"DND5E.TraitSkillsPlural.one": "技能習熟",
-"DND5E.TraitSkillsPlural.other": "技能習熟",
-"DND5E.TraitToolPlural.one": "道具習熟",
-"DND5E.TraitToolPlural.other": "道具習熟",
-"DND5E.TraitToolProf": "道具習熟",
-"DND5E.TraitWeaponPlural.one": "武器習熟",
-"DND5E.TraitWeaponPlural.other": "武器習熟",
-"DND5E.TraitWeaponProf": "武器習熟",
+
+"DND5E.TRAIT": {
+  "Action": {
+    "Configure": "{trait}設定"
+  },
+  "All": "すべての{category}",
+  "Armor": {
+    "one": "防具訓練",
+    "other": "防具訓練",
+    "title": "防具訓練"
+  },
+  "ArmorLegacy": {
+    "one": "防具習熟",
+    "other": "防具習熟",
+    "title": "防具習熟"
+  },
+  "Condition": {
+    "Immunity": {
+      "one": "状態完全耐性",
+      "other": "状態完全耐性",
+      "title": "状態完全耐性"
+    }
+  },
+  "Choose": {
+    "AnyCounted": "任意の{type}{count}つ",
+    "AnyUncounted": "任意の{type}",
+    "List": "{list}から{count}つ",
+    "Other": "他の{type}から{count}つ",
+    "Wrapper": "{choices}を選択"
+  },
+  "Chosen": "選択された特性",
+  "Damage": {
+    "Immunity": {
+      "one": "ダメージ完全耐性",
+      "other": "ダメージ完全耐性",
+      "title": "ダメージ完全耐性"
+    },
+    "Modification": {
+      "one": "ダメージ修正",
+      "other": "ダメージ修正",
+      "title": "ダメージ修正"
+    },
+    "Resistance": {
+      "one": "ダメージ抵抗",
+      "other": "ダメージ抵抗",
+      "title": "ダメージ抵抗"
+    },
+    "Vulnerability": {
+      "one": "ダメージ脆弱性",
+      "other": "ダメージ脆弱性",
+      "title": "ダメージ脆弱性"
+    }
+  },
+  "Generic": {
+    "one": "特性",
+    "other": "特性",
+    "title": "特性"
+  },
+  "Language": {
+    "one": "言語",
+    "other": "言語",
+    "title": "言語"
+  },
+  "Save": {
+    "one": "セーヴ習熟",
+    "other": "セーヴ習熟",
+    "title": "セーヴ習熟"
+  },
+  "Skill": {
+    "one": "技能習熟",
+    "other": "技能習熟",
+    "title": "技能習熟"
+  },
+  "Tool": {
+    "one": "道具習熟",
+    "other": "道具習熟",
+    "title": "道具習熟"
+  },
+  "Weapon": {
+    "one": "武器習熟",
+    "other": "武器習熟",
+    "title": "武器習熟"
+  }
+},
+
 "DND5E.Traits": "特性",
-"DND5E.TraitsChosen": "選択された特性",
 
 "DND5E.TRANSFORM": {
   "Action": {
@@ -4883,15 +6014,20 @@
         "label": "カスタマイズ",
         "hint": "選択したプリセットが提供するデフォルト変化設定ではなく、カスタム設定を使用します。"
       },
+      "formless": {
+        "hint": "すべての形態を解除し、既定の状態に戻ることを許可します。",
+        "label": "無形"
+      },
       "identifier": {
         "label": "クラス識別子",
         "hint": "キャラクターレベルまたは特定のクラスレベルを使用してプロファイルレベル制限を決定するために使用される識別子。"
       },
       "mode": {
         "label": "モード",
-        "hint": "変化元クリーチャーの選択方法を設定します。",
-        "CR": "脅威度による",
-        "Direct": "直接リンクで指定"
+        "hint": "変身による変更の決定方法を設定します。",
+        "CR": "クリーチャーのデータ（脅威度による）",
+        "Direct": "クリーチャーのデータ（直接リンクによる）",
+        "Form": "形態を選択"
       },
       "preset": {
         "label": "プリセット"
@@ -4899,6 +6035,7 @@
     }
   },
   "Hint": "別のキャラクターのデータを使用してキャラクターを変更します。",
+  "NoForm": "形態なし",
   "Preset": {
     "Appearance": {
       "Label": "外見のみ"
@@ -5271,9 +6408,6 @@
   }
 },
 
-"DND5E.Unknown": "不明",
-"DND5E.Unlimited": "無制限",
-
 "DND5E.USAGE": {
   "SECTION": {
     "Consumption": "消費",
@@ -5332,6 +6466,7 @@
       "Delete": "回復プロファイルを削除"
     },
     "Combat": "戦闘",
+    "Empty": "回復が指定されていません。上の<i class=\"fas fa-plus\"></i>ボタンで回復期間を追加してください。",
     "Never": "しない",
     "Period": {
       "Dawn": {
@@ -5576,7 +6711,7 @@
 "DND5E.VersatileDamage": "代替ダメージ",
 "DND5E.VsDC": "セーヴ難易度",
 "DND5E.Vulnerabilities": "脆弱性",
-"DND5E.WarnBadACFormula": "アーマー計算の式を解決できませんでした。",
+"DND5E.WarnBadACFormula": "AC計算式「{formula}」を評価できませんでした。",
 "DND5E.WarnCantAddMultipleAdvancements": "現在は同じキャラクターに複数の成長効果をもったアイテムを追加できません。お手数ですが、個別に追加してください。",
 "DND5E.WarnMultipleArmor": "鎧が一つ以上装備されています。計算に不具合が出るかもしれません。",
 "DND5E.WarnMultipleShields": "盾が一つ以上装備されています。計算に不具合が出るかもしれません。",
@@ -5594,6 +6729,42 @@
       }
     },
     "damage": {
+      "base": {
+        "bonus": {
+          "label": "基本ダメージ・ボーナス"
+        },
+        "custom": {
+          "enabled": {
+            "label": "カスタム基本ダメージ式を使用"
+          },
+          "formula": {
+            "label": "カスタム基本ダメージ式"
+          }
+        },
+        "denomination": {
+          "label": "基本ダメージ・ダイス面"
+        },
+        "number": {
+          "label": "基本ダメージ・ダイス数"
+        },
+        "scaling": {
+          "formula": {
+            "label": "基本ダメージ拡充式"
+          },
+          "mode": {
+            "label": "基本ダメージ拡充モード"
+          },
+          "number": {
+            "label": "基本ダメージ拡充値"
+          }
+        },
+        "types": {
+          "label": "基本ダメージ種別"
+        }
+      },
+      "bonus": {
+        "label": "ダメージボーナス"
+      },
       "hint": "武器からの固有ダメージダイス。攻撃時には能力修正値および追加のダメージ式が自動的に適用されます。"
     },
     "mastery": {
@@ -5626,6 +6797,41 @@
 "DND5E.WeaponSimpleProficiency": "単純武器",
 "DND5E.WeaponSimpleR": "単純遠隔武器",
 "DND5E.Weight": "重量",
+
+"DND5E.WELCOME": {
+  "Button": "ウェルカム画面",
+  "Message": {
+    "Bugs": "<p>不具合が発生した場合は、<a href=\"{discord}\">公式Discord</a>でコミュニティに相談するか、システムの<a href=\"{issues}\">課題管理</a>に報告してください。</p>",
+    "Changes": "<p>最新リリースの<a href=\"{changes}\">変更内容</a>を確認できます。</p>",
+    "Content": "<p><strong>公式コンテンツ</strong>タブでは、利用可能なD&D 5eの書籍を確認し、このワールドで有効化できます。</p>",
+    "Documentation": "<p>システムの詳しい使い方は<a href=\"{wiki}\">ドキュメントWiki</a>をご覧ください。</p>",
+    "Introduction": "<p><strong>ダンジョンズ＆ドラゴンズ第5版</strong>の公式ゲームシステムへようこそ。</p>",
+    "MoreContent": "<p>その他のダンジョンズ＆ドラゴンズ第5版コンテンツは公式<a href=\"{marketplace}\">Foundry VTTマーケットプレイス</a>をご覧ください。</p>"
+  },
+  "Module": {
+    "Enabled": "有効",
+    "NotInstalled": "未インストール"
+  },
+  "Section": {
+    "adventures": "冒険",
+    "core": "基本ルールブック",
+    "expanded": "追加ルールブック",
+    "more": "その他のコンテンツ"
+  },
+  "Settings": {
+    "Label": "設定",
+    "Metric": {
+      "Hint": "距離、重量、体積のデフォルトをメートル法に切り替えます。",
+      "Label": "メートル法を使用"
+    }
+  },
+  "Tab": {
+    "main": "ようこそ",
+    "modules": "公式コンテンツ"
+  },
+  "Title": "D&D 5eへようこそ"
+},
+
 "DND5E.WhisperedTo": "秘話先",
 "DND5E.Wiki": "Wiki",
 "DND5E.available": "使用可能",
@@ -5643,10 +6849,11 @@
   "CheckShort": "{check}",
   "CheckLong": "{check}判定",
   "CheckUsing": "{tool}を使用する{check}",
-  "DamageExtended": "<em><strong>ヒット：</strong></em> {damage} ダメージ",
+  "DamageAverage": "{average} <span class=\"formula-group\">({formula})</span> {type}",
   "DamageDouble": "{first} および {second}",
+  "DamageExtended": "<em>ヒット：</em>{damage}",
+  "DamageLong": "{damage}ダメージ",
   "DamageShort": "{formula}{type}",
-  "DamageLong": "{average} <span class=\"formula-group\">({formula})</span> {type}",
   "DC": "難易度{dc}の【{check}】",
   "DCPassiveShort": "難易度{dc}の受動{check}",
   "DCPassiveLong": "受動{check}が{dc}以上",
@@ -5666,7 +6873,32 @@
   }
 },
 
+"EDITOR.DND5E.Inserts": {
+  "Advice": "一般的な助言",
+  "Attack": "攻撃ロール",
+  "Award": "報酬",
+  "Check": "能力値判定",
+  "Damage": "ダメージ",
+  "EnrichersGroup": "D&Dエンリッチャー",
+  "FloatLeft": "左に回り込み",
+  "FloatRight": "右に回り込み",
+  "Group": "D&Dブロック",
+  "HabitatTreasure": "生息地と財宝",
+  "Healing": "回復",
+  "Item": "アイテム",
+  "Lookup": "参照",
+  "Narrative": "物語",
+  "Notable": "注目",
+  "Quest": "クエスト",
+  "Quote": "引用",
+  "Reference": "参照",
+  "Save": "セーヴィング･スロー",
+  "Skill": "技能判定",
+  "VTTAdvice": "VTTの助言"
+},
+
 "EFFECT.DND5E": {
+  "StatusAntimagic": "魔法無効",
   "StatusBleeding": "出血",
   "StatusBloodied": "重傷",
   "StatusBurning": "炎上",
@@ -5823,18 +7055,31 @@
 
 "KEYBINDINGS.DND5E.DragCopy": "ドラッグ時に複製を作る",
 "KEYBINDINGS.DND5E.DragMove": "ドラッグ時に移動を優先する",
-"KEYBINDINGS.DND5E.SkipDialogNormal": "ダイアログをスキップ",
+"KEYBINDINGS.DND5E.OpenCompendiumBrowser": "辞典ブラウザを開く",
 "KEYBINDINGS.DND5E.SkipDialogAdvantage": "ダイアログをスキップ（有利/クリティカルでロール）",
 "KEYBINDINGS.DND5E.SkipDialogDisadvantage": "ダイアログをスキップ（不利でロール）",
+"KEYBINDINGS.DND5E.SkipDialogNormal": "ダイアログをスキップ",
+"KEYBINDINGS.DND5E.ToggleSheetMode": "シートモード切替",
 
 "MACRO.5eMissingTargetWarn": "操作しているキャラクター「{actor}」は「{name}」と名前のつく{type}を所持していません。",
 "MACRO.5eMultipleTargetsWarn": "操作しているキャラクター「{actor}」には複数個の「{name}」と名前のつく{type}が存在しています。一番最初に一致したものが選択されます。",
 "MACRO.5eNoActorSelected": "選択されたキャラクターがありませんのでマクロを実行できませんでした。",
 "MACRO.5eUnownedWarn": "アイテムマクロは所有しているアイテムのみに対して作成できます。",
 
-"MIGRATION.5eBegin": "D&D5版システムのバージョン{version}への移行を行っています。作業が完了するまでワールドやサーバーを閉じないでください。",
-"MIGRATION.5eComplete": "D&D5版システムのバージョン{version}への移行が完了しました！",
-"MIGRATION.5eVersionTooOldWarning": "現在使用しているD&D5版のシステムバージョンが想定以上に古いため、正確なデータ移行ができません。頑張ってやってみますが、途中でエラーが出ることが予想されます。",    
+"MIGRATION.DND5E": {
+  "Compendium": {
+    "Failed": "辞典 {compendium} の移行に失敗しました。",
+    "Migrate": "辞典 {compendium} をバージョン {version} 向けに移行しています。",
+    "Refresh": "辞典 {compendium} を更新しています。"
+  },
+  "World": {
+    "Begin": "D&D5版システムのバージョン{version}への移行を行っています。作業が完了するまでワールドやサーバーを閉じないでください。",
+    "Complete": "D&D5版システムのバージョン{version}への移行が完了しました！"
+  },
+  "Warning": {
+    "VersionTooOld": "現在使用しているD&D5版のシステムバージョンが想定以上に古いため、正確なデータ移行ができません。頑張ってやってみますが、途中でエラーが出ることが予想されます。"
+  }
+},
 
 "SETTINGS.5eAutoCollapseCardL": "チャットログのアイテムカードの説明を自動的にたたみます。",
 "SETTINGS.5eAutoCollapseCardN": "チャットのアイテムカードをたたむ",
@@ -5844,24 +7089,49 @@
 "SETTINGS.5eNoAdvancementsL": "クラスのレベルが上昇したときの選択肢を表示しなくなります。",
 "SETTINGS.5eNoConcentrationN": "集中の管理を無効化する",
 "SETTINGS.5eNoConcentrationL": "自動化された集中管理を無効にします。",
+"SETTINGS.5eNoExhaustionN": "消耗状態の自動化を無効化",
+"SETTINGS.5eNoExhaustionL": "システムの消耗状態の自動化を無効にします。",
 "SETTINGS.5eGridAlignedSquareTemplatesL": "呪文やアイテムの使用から出現した四角テンプレートはマス目に沿うようになり、回転が不可となります。",
 "SETTINGS.5eGridAlignedSquareTemplatesN": "四角テンプレートは回転不可",
 "SETTINGS.DND5E": {
   "AUTOMATION": {
+    "Autosize": {
+      "Hint": "コマの寸法と表示倍率をサイズ分類に基づいて自動調整します。",
+      "Name": "コマのサイズを同期"
+    },
+    "Falling": {
+      "Name": "落下の自動処理を無効化",
+      "Hint": "コマの落下状態を追跡しません。"
+    },
     "Movement": {
       "Name": "移動の自動化",
       "Hint": "システムで使用される移動自動化の程度を設定します：コマのブロックを含む完全自動化、移動困難な地形のみの部分自動化、または完全にオフ。",
       "Full": "完全",
       "NoBlocking": "部分的",
       "None": "なし"
+    },
+    "SenseVision": {
+      "Name": "感覚をコマの視覚と同期",
+      "Hint": "アクターの感覚に基づき、コマの視覚範囲・視覚モード・感知モードを自動設定します。",
+      "Notice": "視覚と感知は、このアクターの{senses}から同期されています。",
+      "Senses": "感覚"
     }
   },
   "BLOODIED": {
     "Name": "重傷状態",
     "Hint": "重傷状態を自動的に追跡するかどうか、その表示方法を設定します。",
-    "All": "味方と敵の両方に表示",
-    "Player": "味方にのみ表示",
+    "All": "友好的、中立、敵対的なコマに表示",
+    "Player": "友好的なコマにのみ表示",
     "None": "表示しない"
+  },
+  "CHATLOG": {
+    "Hint": "チャットログのテーマを指定します。デフォルトではアプリケーションのテーマを継承します。",
+    "Name": "チャットログのテーマ",
+    "Options": {
+      "blank": "デフォルト",
+      "dark": "ダーク",
+      "light": "ライト"
+    }
   },
   "COLLAPSETRAYS": {
     "Name": "トレイを縮小する",
@@ -5879,13 +7149,32 @@
       "Name": "敏捷力同値の制御",
       "Hint": "イニシアチブの同値時に、敏捷力の基本値を加えて順位を決定する。"
     },
+    "AutoApplyDowned": {
+      "Name": "ダウン状態の自動適用",
+      "Hint": "戦闘中にHPが0になったクリーチャーを自動的に死亡または気絶としてマークします。重要でないNPCは死亡になります。重要なNPCとPCはまず気絶になり、死亡セーヴィング・スローに3回失敗すると死亡になります。",
+      "None": "しない",
+      "DeadOnly": "NPCのみ（死亡のみ）",
+      "NPCs": "NPCのみ（死亡と気絶）",
+      "All": "常に"
+    },
     "InitiativeScore": {
       "Name": "イニシアチブ値",
       "Hint": "クリーチャーのイニシアチブをロールする代わりに、固定値（10 + ボーナス）を使用する。",
       "All": "すべてのキャラクターにスコアを適用",
       "None": "常にイニシアチブをロール",
       "NPCs": "GM管理のNPCにスコアを適用"
+    },
+    "InitiativeGroupCombatants": {
+      "Name": "戦闘参加者をグループ化",
+      "Hint": "同じイニシアチブ値の戦闘参加者を遭遇トラッカーでグループ化します。"
+    },
+    "InitiativeGroupRoll": {
+      "Name": "クリーチャーごとに1回ロール",
+      "Hint": "同一のクリーチャーに同じイニシアチブ・ロールを使用します。"
     }
+  },
+  "CONDITIONS": {
+    "Name": "状態"
   },
   "CRITICAL": {
     "Name": "クリティカルダメージ",
@@ -5901,6 +7190,16 @@
   "DEFAULTSKILLS": {
     "Name": "デフォルト技能",
     "Hint": "習熟度に関係なく、NPCシートに表示されるデフォルトの技能。"
+  },
+  "ENCOUNTERS": {
+    "Name": "遭遇",
+    "EncounterPlacementBehavior": {
+      "Name": "配置オプション",
+      "Hint": "シーンに配置した際、遭遇メンバーを戦闘に追加するかどうかを設定します。",
+      "CreateCombatants": "戦闘に追加",
+      "None": "何もしない",
+      "RollInitiative": "戦闘に追加してイニシアチブをロール"
+    }
   },
   "General": "一般",
   "LOYALTY": {
@@ -5938,11 +7237,19 @@
       "Yes": "ロールし、チャットカードを作成"
     }
   },
-  "THEME": {
-    "Name": "テーマ",
-    "Hint": "UIやシートに適用されるテーマ。「自動」を選択した場合、ブラウザやOSに定義されたテーマが自動的に使用されます。"
+  "PIETY": {
+    "Hint": "プレイヤー・キャラクターの任意ルール「信仰心」の追跡を有効にする。",
+    "Name": "信仰心"
   },
   "PERMISSIONS": {
+    "AllowDamage": {
+      "Hint": "プレイヤーが所有するコマにダメージを適用できるようにします。",
+      "Name": "プレイヤーによるダメージ適用を許可"
+    },
+    "AllowEffects": {
+      "Hint": "所有するアクターが効果の目標になった際、プレイヤーが効果適用トレイを使用できるようにします。",
+      "Name": "プレイヤーによる効果適用を許可"
+    },
     "AllowRests": {
       "Hint": "プレイヤーがキャラクターシートから直接休憩を取れるようにします。この機能を無効にすると、プレイヤーはGMがパーティに要求した場合のみ休憩を取れるようになります。",
       "Name": "個別の休憩を許可"
@@ -5956,11 +7263,19 @@
       "Name": "変化を許可"
     }
   },
+  "RENOWN": {
+    "Hint": "キャラクターとグループの名声を管理するオプションを有効にします。",
+    "Name": "名声値"
+  },
   "RULESVERSION": {
     "Name": "ルールバージョン",
     "Hint": "2024年版と2014年版のルールセットの間で様々なルールの処理を変更します。",
     "Legacy": "従来ルール（2014年）",
     "Modern": "最新ルール（2024年）"
+  },
+  "SUMMARIZECHAT": {
+    "Hint": "一部の結果を完全なチャットカードではなく要約として追加します。",
+    "Name": "チャットカードの要約"
   },
   "VARIANT": {
     "Hint": "システムで提供されるルールのバリエーションを有効化し、設定します。",
@@ -6032,20 +7347,190 @@
       "Hint": "DMがチャットに投稿する際、NPCのアイテム説明をプレイヤーから隠す。チャット用の説明が設定されていないアイテムの説明のみ非表示になる。",
       "Name": "NPCの説明を隠す"
     }
-  }
-},
-
-"SHEETS.DND5E": {
-  "THEME": {
-    "Label": "テーマ",
-    "Automatic": "自動",
-    "Dark": "ダーク",
-    "Light": "ライト"
-  }
+  },
+  "THEME.Hint": "UIやシートに適用されるテーマ。「自動」を選択した場合、ブラウザやOSに定義されたテーマが自動的に使用されます。",
+  "THEME.Name": "テーマ"
 },
 
 "SOURCE.BOOK.FreeRules": "フリールール",
 "SOURCE.BOOK.SRD51": "システム・リファレンス・ドキュメント 5.1",
-"SOURCE.BOOK.SRD52": "System Reference Document 5.2",
-"SIDEBAR.SortModePriority": "優先順でソートする"
+"SOURCE.BOOK.SRD52": "システム・リファレンス・ドキュメント5.2",
+"SIDEBAR.SortModePriority": "優先順でソートする",
+"COMMON.AreYouSure": "本当によろしいですか？",
+"COMMON.Cancel": "キャンセル",
+"COMMON.Confirm": "確定",
+"COMMON.Default": "デフォルト",
+"COMMON.Delete": "削除",
+"COMMON.No": "いいえ",
+"COMMON.None": "なし",
+"COMMON.Unknown": "不明",
+"COMMON.Yes": "はい",
+"DND5E.ACTIVEEFFECT.AttributeKeyTooltip": "一般的なキーの一覧については、<a href=\"{url}\">wiki</a>を参照してください。",
+"DND5E.ACTIVEEFFECT.FIELDS.statuses.hint": "このアクティブ効果の影響下にある間、目標は次の追加の効果も適用される。",
+"DND5E.ACTIVEEFFECT.FIELDS.statuses.label": "状態",
+"DND5E.AbilityCheckBonus": "判定ボーナス",
+"DND5E.ActiveEffectOverrideWarning": "この値はアクティブ効果によって変更されていますので編集不可能です。効果を無効にしてから編集してください。",
+"DND5E.AddEmbeddedItemPromptHint": "これらのアイテムを君のキャラクターシートに追加しますか？",
+"DND5E.AdvancementChoices": "選択",
+"DND5E.AdvancementClassRestriction": "利用できるクラス",
+"DND5E.AdvancementClassRestrictionNone": "すべてのクラス",
+"DND5E.AdvancementClassRestrictionPrimary": "元のクラスのみ",
+"DND5E.AdvancementClassRestrictionSecondary": "マルチクラスのみ",
+"DND5E.AdvancementConfigurationActionDisable": "編集を無効化",
+"DND5E.AdvancementConfigurationActionEnable": "編集を有効化",
+"DND5E.AdvancementConfigurationModeDisabled": "編集が無効化されています",
+"DND5E.AdvancementConfigurationModeEnabled": "編集が有効化されています",
+"DND5E.AdvancementConfigureAllowDrops": "PL追加を許可",
+"DND5E.AdvancementConfigureAllowDropsHint": "PLがこの成長メニューに独自のアイテム追加するのを許可しますか？",
+"DND5E.AdvancementConfigureDropAreaHint": "PLが選ぶ選択肢をここにドラッグ＆ドロップして追加できます。",
+"DND5E.AdvancementConfigureTitle": "{item}の成長設定",
+"DND5E.AdvancementConfiguredComplete": "設定済み",
+"DND5E.AdvancementConfiguredIncomplete": "未設定",
+"DND5E.AdvancementCustomIcon": "カスタムアイコン",
+"DND5E.AdvancementCustomTitle": "カスタム名",
+"DND5E.AdvancementFlowDropAreaHint": "アイテムをここにドロップすると、獲得できるようになります。",
+"DND5E.AdvancementHint": "ヒント",
+"DND5E.AdvancementItemTypeInvalidWarning": "{type}のアイテムはこの成長種別に追加できません。",
+"DND5E.AdvancementLevelAnyHeader": "任意のレベル",
+"DND5E.AdvancementLevelDownConfirmationMessage": "このクラスのレベルを下げることでそのレベルで獲得した選択肢を初期化します。下のチェックボックスを有効にしているときにのみ初期化されます。",
+"DND5E.AdvancementLevelDownConfirmationTitle": "レベル減少確認",
+"DND5E.AdvancementLevelHeader": "レベル {level}",
+"DND5E.AdvancementLevelNoneHeader": "レベルなし",
+"DND5E.AdvancementModifyChoices": "選択肢編集",
+"DND5E.AdvancementSaveButton": "成長を保存",
+"DND5E.AdvancementSelectionCreateButton": "成長作成",
+"DND5E.AdvancementSelectionTitle": "成長の種別を選択",
+"DND5E.AdvancementTitle": "成長",
+"DND5E.ArmorClassCalculation": "計算方法",
+"DND5E.ArmorClassCustom": "カスタム",
+"DND5E.ArmorClassDraconic": "竜の防御力",
+"DND5E.ArmorClassEquipment": "装備中の防具",
+"DND5E.ArmorClassFlat": "手動",
+"DND5E.ArmorClassFormula": "式",
+"DND5E.ArmorClassMage": "メイジ・アーマー",
+"DND5E.ArmorClassMotionless": "静止時のアーマー･クラス",
+"DND5E.ArmorClassNatural": "外皮",
+"DND5E.ArmorClassUnarmored": "防具無し",
+"DND5E.ArmorClassUnarmoredBarbarian": "鎧わぬ守り（バーバリアン）",
+"DND5E.ArmorClassUnarmoredBard": "鎧わぬ守り（バード）",
+"DND5E.ArmorClassUnarmoredMonk": "鎧わぬ守り（モンク）",
+"DND5E.ArmorConfig": "アーマー設定",
+"DND5E.ArmorConfigHint": "この上のテキストボックスを変更すれば自動計算を上書きできます。",
+"DND5E.BiopgrahyPublicEdit": "公開経歴を編集",
+"DND5E.CONDITIONS.RiderConditions.hint": "このアクティブ効果の影響下にある間、目標は次の追加の効果も適用される。",
+"DND5E.CONDITIONS.RiderConditions.label": "追加の状態",
+"DND5E.CheckBonus": "判定ボーナス",
+"DND5E.ConImm": "状態完全耐性",
+"DND5E.ConcentratingEnd": "集中をやめるする対象",
+"DND5E.ConcentratingEndChoice": "一つ以上の効果に集中しています。終了する効果を選んでください。",
+"DND5E.ConcentratingItemless": "無名の集中先",
+"DND5E.ConcentratingLimited": "追加の効果に集中することができません。",
+"DND5E.ConcentratingMissingItem": "入れ替わり先の集中が存在しません。",
+"DND5E.ConcentratingOn": "'{name}' {type}の集中を維持しています。",
+"DND5E.ConcentratingWarnLimit": "すでに他の呪文に集中しています！",
+"DND5E.ConcentratingWarnLimitOptional": "このアイテムを使用するには、すでに維持している他の集中をやめる必要があります。",
+"DND5E.ConcentratingWarnLimitZero": "集中を維持することができません！",
+"DND5E.ConcentrationAbbr": "集",
+"DND5E.ConcentrationBonus": "集中ボーナス",
+"DND5E.ConcentrationBreak": "集中をやめる",
+"DND5E.ConcentrationBreakWarning": "他のキャラクターに適用されている途中の効果の集中をやめるにはGMがログインしている状態が必要です。",
+"DND5E.ConcentrationConfigurationHint": "このクリーチャーの集中に関するボーナスを設定します。",
+"DND5E.ConcentrationDuration": "精神集中、最大{duration}まで",
+"DND5E.ConcentrationLimit": "集中上限",
+"DND5E.DamImm": "ダメージ完全耐性",
+"DND5E.DamMod": "ダメージ修正",
+"DND5E.DamRes": "ダメージ抵抗",
+"DND5E.DamVuln": "脆弱性",
+"DND5E.DeathSaveBonus": "死亡セーヴボーナス",
+"DND5E.DeathSaveCriticalSuccess": "{name} のセーヴィング･スローがクリティカル成功！１HPまで回復しました！",
+"DND5E.DeathSaveFailure": "{name} は、3回の死亡セーヴが失敗に終わり、死亡しました！",
+"DND5E.DeathSaveSuccess": "{name} は、3回の死亡セーヴが成功し、容態が安定しました！",
+"DND5E.EffectApplyWarningConcentration": "他のキャラクターが集中している効果を適用するには、GM 権限が必要です。",
+"DND5E.EffectApplyWarningOwnership": "自分が所有していないコマに効果を適用することはできません。",
+"DND5E.EffectCreate": "効果作成",
+"DND5E.EffectDelete": "効果削除",
+"DND5E.EffectDisable": "効果を無効化",
+"DND5E.EffectEdit": "効果編集",
+"DND5E.EffectEnable": "効果を有効化",
+"DND5E.EffectInactive": "未発動効果",
+"DND5E.EffectNew": "新規効果",
+"DND5E.EffectPassive": "受動的効果",
+"DND5E.EffectTemporary": "一時的効果",
+"DND5E.EffectToggle": "効果切替",
+"DND5E.EffectType.Inactive": "無効",
+"DND5E.EffectType.Passive": "受動",
+"DND5E.EffectType.Temporary": "一時的",
+"DND5E.EffectType.Unavailable": "使用不可",
+"DND5E.EffectUnavailable": "使用不可効果",
+"DND5E.EffectUnavailableInfo": "元となるアイテムを装備することで使用可能になります",
+"DND5E.Effects": "効果",
+"DND5E.EffectsApplyTokens": "選択したコマに適用",
+"DND5E.EffectsSearch": "効果を検索",
+"DND5E.InitiativeBonus": "イニシアチブ修正",
+"DND5E.ItemRarityArtifact": "アーティファクト",
+"DND5E.ItemRarityCommon": "コモン",
+"DND5E.ItemRarityLegendary": "レジェンダリー",
+"DND5E.ItemRarityMundane": "非魔法的",
+"DND5E.ItemRarityRare": "レア",
+"DND5E.ItemRarityUncommon": "アンコモン",
+"DND5E.ItemRarityVeryRare": "ヴェリーレア",
+"DND5E.ModuleArtConfigH": "Modが提供している素材のうち、どちらを使用するのか設定できます。",
+"DND5E.ModuleArtConfigL": "画像素材設定",
+"DND5E.ModuleArtConfigN": "提供素材",
+"DND5E.ModuleArtConfigPortraits": "立ち絵画像",
+"DND5E.ModuleArtConfigTokens": "コマ画像",
+"DND5E.ModuleArtPriorityDecrease": "優先度を上げる",
+"DND5E.ModuleArtPriorityHint": "使用されるアートのソースを矢印で調整出来ます。同じコマに対する複数のソース置き換えが発生した場合、優先度が高い方から適用されます。",
+"DND5E.ModuleArtPriorityIncrease": "優先度を下げる",
+"DND5E.SaveBonus": "セーヴ・ボーナス",
+"DND5E.SkillBonusCheck": "判定修正値",
+"DND5E.TraitAll": "すべての{category}",
+"DND5E.TraitArmorLegacyPlural.one": "防具習熟",
+"DND5E.TraitArmorLegacyPlural.other": "防具習熟",
+"DND5E.TraitArmorLegacyProf": "防具習熟",
+"DND5E.TraitArmorPlural.one": "防具訓練",
+"DND5E.TraitArmorPlural.other": "防具訓練",
+"DND5E.TraitArmorProf": "防具訓練",
+"DND5E.TraitCIPlural.one": "状態完全耐性",
+"DND5E.TraitCIPlural.other": "状態完全耐性",
+"DND5E.TraitConfig": "{trait}設定",
+"DND5E.TraitConfigChooseAnyCounted": "任意の{type}{count}つ",
+"DND5E.TraitConfigChooseAnyUncounted": "任意の{type}",
+"DND5E.TraitConfigChooseList": "以下から{count}つ選択；{list}",
+"DND5E.TraitConfigChooseOther": "他から{count}つ選択；{type}",
+"DND5E.TraitConfigChooseWrapper": "{choices}",
+"DND5E.TraitDIPlural.one": "ダメージ完全耐性",
+"DND5E.TraitDIPlural.other": "ダメージ完全耐性",
+"DND5E.TraitDMPlural.one": "ダメージ修正",
+"DND5E.TraitDMPlural.other": "ダメージ修正",
+"DND5E.TraitDRPlural.one": "ダメージ抵抗",
+"DND5E.TraitDRPlural.other": "ダメージ抵抗",
+"DND5E.TraitDVPlural.one": "ダメージ脆弱性",
+"DND5E.TraitDVPlural.other": "ダメージ脆弱性",
+"DND5E.TraitGenericPlural.one": "特性",
+"DND5E.TraitGenericPlural.other": "特性",
+"DND5E.TraitLanguagesPlural.one": "言語",
+"DND5E.TraitLanguagesPlural.other": "言語",
+"DND5E.TraitSave": "保存",
+"DND5E.TraitSavesPlural.one": "セーヴ習熟",
+"DND5E.TraitSavesPlural.other": "セーヴ習熟",
+"DND5E.TraitSelectorSpecial": "その他 (;で区切る)",
+"DND5E.TraitSkillsPlural.one": "技能習熟",
+"DND5E.TraitSkillsPlural.other": "技能習熟",
+"DND5E.TraitToolPlural.one": "道具習熟",
+"DND5E.TraitToolPlural.other": "道具習熟",
+"DND5E.TraitToolProf": "道具習熟",
+"DND5E.TraitWeaponPlural.one": "武器習熟",
+"DND5E.TraitWeaponPlural.other": "武器習熟",
+"DND5E.TraitWeaponProf": "武器習熟",
+"DND5E.TraitsChosen": "選択された特性",
+"DND5E.Unknown": "不明",
+"DND5E.Unlimited": "無制限",
+"MIGRATION.5eBegin": "D&D5版システムのバージョン{version}への移行を行っています。作業が完了するまでワールドやサーバーを閉じないでください。",
+"MIGRATION.5eComplete": "D&D5版システムのバージョン{version}への移行が完了しました！",
+"MIGRATION.5eVersionTooOldWarning": "現在使用しているD&D5版のシステムバージョンが想定以上に古いため、正確なデータ移行ができません。頑張ってやってみますが、途中でエラーが出ることが予想されます。",
+"SHEETS.DND5E.THEME.Automatic": "自動",
+"SHEETS.DND5E.THEME.Dark": "ダーク",
+"SHEETS.DND5E.THEME.Label": "テーマ",
+"SHEETS.DND5E.THEME.Light": "ライト"
 }

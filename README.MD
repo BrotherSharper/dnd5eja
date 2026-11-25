@@ -4,8 +4,11 @@
 * **翻訳ファイル提供者**: [Brother Sharp, Asami, touge]
 * **ベーシックルール整備協力者**: [TAKUMI]
 * **SRD整備訳協力者**: [SIM_KAZ, TAKUMI, のらせす, コーラ, うどんみ, くろたる, アイリッシュ, なる, kenken, しきちきん, takagi, SikaZika, Jean.N, 弌鳥トリィ, B03, Corsha, SIM]
-* **対応 dnd5e バージョン**: **5.3.0〜5.3.3**（Stable `release-5.3.3` 追従）
-* **対応 Foundry VTT**: **13〜14**（minimum 13 / verified 14）
+* **マニフェスト対象 dnd5e バージョン**: **6.1.1**
+* **マニフェスト対象 Foundry VTT**: **14.367以降**（verified 14）
+
+> 言語ファイルは **dnd5e 6.1.1** の英語ファイルに更新されています（[参照元](https://github.com/foundryvtt/dnd5e/blob/bc1b2c921e2f306dc5079f8de883ad64607118a6/lang/en.json)、[ライセンス](docs/dnd5e-license.txt)）。一部の翻訳は[6.0作業線](https://github.com/kenken-trpg/dnd5eja/tree/153d40a57378dbfd909fc212c9d902c7efe432c8)を参考にしています。
+> 6.1.1で構造が変わった7つのキーは5.3と共存できないため、5.3では一部の表示が翻訳されない場合があります。マニフェストは6.1.1を対象としていますが、言語ファイル以外の6.1.1対応は未検証です。
 
 > このブランチ（`maintenance/5.3`）は **dnd5e 5.3.x / Foundry V13–14** 向けのメンテ線です。  
 > **いまの `master` は当面 5.3 相当のまま**です。**dnd5e 6.0 / Foundry 14.359+** 向けは作業ブランチ `feature/dnd5e-6.0` を利用してください（将来 `master` へマージ予定）。  
