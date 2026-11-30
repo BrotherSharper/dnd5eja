@@ -240,6 +240,74 @@ Hooks.once('babele.init', (babele) => {
 				});
 			},
 
+			"activities": (activities, translations) => {
+				if (!activities || !translations || typeof translations !== "object") return activities;
+
+				const result = foundry.utils.deepClone(activities);
+				for (const [id, activity] of Object.entries(result)) {
+					const name = translations[id]?.name;
+					if (activity && typeof name === "string" && name.trim()) activity.name = name;
+				}
+				return result;
+			},
+
+			"mergeEffects": (effects, translations) => {
+				if (!Array.isArray(effects) || !translations || typeof translations !== "object") return effects;
+
+				const byId = new Map();
+				const byName = new Map();
+				if (Array.isArray(translations)) {
+					for (const translation of translations) {
+						if (!translation || typeof translation !== "object") continue;
+						if (translation._id) byId.set(translation._id, translation);
+						else if (translation.name) byName.set(translation.name, translation);
+					}
+				} else {
+					for (const [key, translation] of Object.entries(translations)) {
+						if (!translation || typeof translation !== "object") continue;
+						byId.set(translation._id || key, translation);
+						byName.set(key, translation);
+					}
+				}
+
+				return effects.map(effect => {
+					const translation = byId.get(effect?._id) || byName.get(effect?.name);
+					if (!translation) return effect;
+
+					const result = foundry.utils.deepClone(effect);
+					for (const field of ["name", "description"]) {
+						const value = translation[field];
+						if (typeof value === "string" && value.trim()) result[field] = value;
+					}
+					return result;
+				});
+			},
+
+			"advancementById": (advancements, translations) => {
+				if (!advancements || typeof advancements !== "object" || !translations || typeof translations !== "object") return advancements;
+
+				const keyed = !Array.isArray(advancements);
+				const translate = (advancement, key) => {
+					const translation = translations[advancement?._id ?? advancement?.id ?? key];
+					if (!translation || typeof translation !== "object") return advancement;
+
+					// The imported 6.0 title/hint placeholders can be stale in 6.1's keyed schema.
+					if (keyed && !Object.prototype.hasOwnProperty.call(translation, "name")) return advancement;
+
+					// Empty translation fields are placeholders, not requests to erase source text.
+					const fields = Object.fromEntries(Object.entries(translation).filter(
+						([field, value]) => (!keyed || field !== "title") && (typeof value !== "string" || value.trim())
+					));
+					return foundry.utils.mergeObject(foundry.utils.deepClone(advancement), fields, {
+						insertKeys: true, overwrite: true, inplace: true
+					});
+				};
+
+				return keyed
+					? Object.fromEntries(Object.entries(advancements).map(([key, advancement]) => [key, translate(advancement, key)]))
+					: advancements.map(advancement => translate(advancement));
+			},
+
 			"advancement": (advancement) => {
 				Object.values(advancement).forEach(item => {
 					if (!item.title) return;

@@ -75,7 +75,7 @@
 		},
 		"Agonizing Blast": {
 			"name": "苦悶の怪光線",
-			"description": "<p>@UUID[Compendium.dnd5e.sells.Item.Z9p1vezIn95jw1Yw]{エルドリッチ・ブラスト／怪光線}を発動する際、その呪文がヒット時に与えるダメージに君の【魅力】修正値を足す</p>"
+			"description": "<p>@UUID[Compendium.dnd5e.spells.Item.Z9p1vezIn95jw1Yw]{エルドリッチ・ブラスト／怪光線}を発動する際、その呪文がヒット時に与えるダメージに君の【魅力】修正値を足す</p>"
 		},
 		"Arcane Recovery": {
 			"name": "秘術回復",
