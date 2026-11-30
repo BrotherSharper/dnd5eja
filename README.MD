@@ -5,26 +5,12 @@
 * **ベーシックルール整備協力者**: [TAKUMI]
 * **SRD整備訳協力者**: [SIM_KAZ, TAKUMI, のらせす, コーラ, うどんみ, くろたる, アイリッシュ, なる, kenken, しきちきん, takagi, SikaZika, Jean.N, 弌鳥トリィ, B03, Corsha, SIM]
 * **マニフェスト対象 dnd5e バージョン**: **6.1.1**
-* **マニフェスト対象 Foundry VTT**: **14.367以降**（verified 14）
+* **マニフェスト対象 Foundry VTT**: **14.367以降**（verified 14） 
 
-> 言語ファイルは **dnd5e 6.1.1** の英語ファイルに更新されています（[参照元](https://github.com/foundryvtt/dnd5e/blob/bc1b2c921e2f306dc5079f8de883ad64607118a6/lang/en.json)、[ライセンス](docs/dnd5e-license.txt)）。一部の翻訳は[6.0作業線](https://github.com/kenken-trpg/dnd5eja/tree/153d40a57378dbfd909fc212c9d902c7efe432c8)を参考にしています。
-> 6.1.1で構造が変わった7つのキーは5.3と共存できないため、5.3では一部の表示が翻訳されない場合があります。マニフェストは6.1.1を対象としていますが、言語ファイル以外の6.1.1対応は未検証です。
-
-> このブランチ（`maintenance/5.3`）は **dnd5e 5.3.x / Foundry V13–14** 向けのメンテ線です。  
-> **いまの `master` は当面 5.3 相当のまま**です。**dnd5e 6.0 / Foundry 14.359+** 向けは作業ブランチ `feature/dnd5e-6.0` を利用してください（将来 `master` へマージ予定）。  
-> 検証ピン: [`docs/dnd5e-pin-5.3.txt`](docs/dnd5e-pin-5.3.txt)
-
-＊現在は2024年版の対応を暫定的に行っています。下の説明が完成するまで時間がかかります。
-使用はできますが、不自然な翻訳に気づきましたら教えて下さい。
+＊現在は2024年/5.5版の対応を暫定的に行っています。使用はできますが、不自然な翻訳に気づきましたら教えて下さい。
 
 ### インストール方法
-
-以下のリンクをモッドとしてインストールしてください。
-
-* 本線（master・当面 5.3 相当）: https://raw.githubusercontent.com/BrotherSharper/dnd5eja/master/module.json
-* 5.3 メンテ線（upstream）: https://raw.githubusercontent.com/BrotherSharper/dnd5eja/maintenance/5.3/module.json
-* 5.3 メンテ線（fork・upstream 反映前の開発用）: https://raw.githubusercontent.com/kenken-trpg/dnd5eja/maintenance/5.3/module.json
-* 6.0 作業線（fork）: https://raw.githubusercontent.com/kenken-trpg/dnd5eja/feature/dnd5e-6.0/module.json
+FVTTのモッド一覧から検索してインストールしてください。
 
 ### 内容
 D&D5版システム用の翻訳ファイルおよび辞典が追加されます。ベーシックルール（整備：TAKUMIさん）およびSRD（整備：オンセ工房サーバのみなさん）の辞典も中に含まれています。
@@ -38,12 +24,11 @@ D&D5版システム用の翻訳ファイルおよび辞典が追加されます�
 * 呪文
 * アイテム＆アイテムリスト
 * マジックアイテム（アイテムに含まれる）
-* NEW すべてのモンスター
+* すべてのモンスター
 
 #### SRD 2024（暫定）
 * クラス、起源、特技、呪文、装備、アクター、表、ルール、モンスターの特徴の`*24`辞典に対応しています。一部の項目は英語のままです。
 * 取り込んだ辞典はdnd5e 6.0用のため、6.1.1では旧版の文章が残る場合があります。6.1のadvancementを翻訳する際は`name`キーを使ってください。旧形式の`title`だけの項目は原文を保持します。
-* Babele 2.8.0以降が必要です。[translate-dnd5e-sdr2-ja](https://github.com/kenken-trpg/translate-dnd5e-sdr2-ja)とは同時に有効にしないでください。同じ辞典の翻訳が重複します。
 * 翻訳元とライセンスは[SRD 2024の権利表記](compendium/SRD-2024-NOTICE.txt)を参照してください。
 
 #### ベーシックルール
